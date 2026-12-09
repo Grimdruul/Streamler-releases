@@ -25,8 +25,9 @@ Needs Windows 10 or 11 (64-bit) and .NET Framework 4.8 (part of Windows). Node.j
 ## Updates
 
 Your data (settings, sign-ins, sounds, statistics, paired tablets) is in `data\` next to `Streamler.exe`; an update never
-touches it. The tray checks for a new version (menu → **Check for updates**) and installs it; before that, update by hand:
-exit Streamler, unblock and unpack the new zip over the old folder.
+touches it. The tray checks for a new version once a week (a blue dot on its icon) and on demand: menu → **Check for
+updates** → **Download and install** → **Install now**. Streamler closes, updates itself and starts again; a backup of the
+program and of the data is made first (tray → **Settings** → **Go back to the previous version** brings it back).
 
 ## The files of a release
 
@@ -71,8 +72,9 @@ Monobank, замовлення музики, розіграш, спінер, л�
 ### Оновлення
 
 Ваші дані (налаштування, входи, звуки, статистика, підключені планшети) лежать у `data\` поруч зі `Streamler.exe`;
-оновлення їх ніколи не чіпає. Трей сам перевіряє нову версію (меню → **Перевірити оновлення**) і встановлює її; доти
-оновлюйте вручну: вийдіть зі Streamler, розблокуйте й розпакуйте новий zip поверх старої папки.
+оновлення їх ніколи не чіпає. Трей раз на тиждень сам перевіряє нову версію (синя крапка на значку) і на вимогу: меню →
+**Перевірити оновлення** → **Завантажити й встановити** → **Встановити зараз**. Streamler закриється, оновиться й запуститься
+знову; перед цим робиться резервна копія програми й даних (трей → **Налаштування** → **Повернути попередню версію** поверне її).
 
 ### Файли релізу
 
