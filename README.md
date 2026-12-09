@@ -9,7 +9,7 @@ This repository holds **only the releases** (the program itself is developed els
 **[⬇ Download the latest version](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — the file
 `Streamler-<version>.zip`.
 
-🇬🇧 English · [🇺🇦 Українською ↓](#-українською)
+<img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#українською)
 
 ## Install
 
@@ -45,9 +45,9 @@ program and of the data is made first (tray → **Settings** → **Go back to th
 
 ---
 
-## 🇺🇦 Українською
+## <img src="assets/flags/ua.svg" height="14" alt=""> Українською
 
-[🇬🇧 English ↑](#streamler--releases)
+[<img src="assets/flags/gb.svg" height="14" alt=""> English ↑](#streamler--releases)
 
 **Streamler** — панель для етерів на Twitch на планшеті: чат із модерацією, керування OBS, оверлеї, нагороди, донати
 Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті поруч із ПК, через вашу домашню мережу.
