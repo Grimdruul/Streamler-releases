@@ -1,0 +1,87 @@
+# Streamler — releases
+
+**Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
+Monobank donations, music requests, a giveaway, a spinner, counters and more — on a tablet next to your PC, over your home
+network. The program runs on your Windows PC; the tablet opens it in the browser.
+
+This repository holds **only the releases** (the program itself is developed elsewhere).
+
+**[⬇ Download the latest version](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — the file
+`Streamler-<version>.zip`.
+
+[Українською ↓](#українською)
+
+## Install
+
+1. **Before unpacking:** right-click the downloaded zip → **Properties** → tick **Unblock** at the bottom → **OK**.
+2. Unpack it into a folder you can write to, e.g. `D:\Streamler` (not `C:\Program Files`).
+3. Start **Streamler.exe**: its icon appears in the tray next to the clock. The icon's menu → **Start the server**; allow
+   **Private networks** when Windows asks about the firewall. **Address for tablets** shows what to open on the tablet,
+   **Pair a device** gives the PIN.
+4. If Windows says «Windows protected your PC»: **More info** → **Run anyway** (the program is not signed).
+
+Needs Windows 10 or 11 (64-bit) and .NET Framework 4.8 (part of Windows). Node.js comes with Streamler.
+
+## Updates
+
+Your data (settings, sign-ins, sounds, statistics, paired tablets) is in `data\` next to `Streamler.exe`; an update never
+touches it. The tray checks for a new version (menu → **Check for updates**) and installs it; before that, update by hand:
+exit Streamler, unblock and unpack the new zip over the old folder.
+
+## The files of a release
+
+| File | What it is |
+|---|---|
+| `Streamler-<version>.zip` | everything: **download this one** |
+| `app-<version>.zip` | everything but Node.js: what the tray downloads for an update |
+| `node-<version>.zip` | Node.js alone: downloaded only when its version changes |
+| `latest.json`, `latest.json.sig` | what the tray reads: the version, the parts with their SHA-256, what is new; signed (the tray refuses anything unsigned) |
+
+## Contact
+
+- Discord: https://discord.gg/bn7B4Tg6h3
+- Mail: streamlersupport@gmail.com
+
+---
+
+## Українською
+
+**Streamler** — панель для етерів на Twitch на планшеті: чат із модерацією, керування OBS, оверлеї, нагороди, донати
+Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті поруч із ПК, через вашу домашню мережу.
+Програма працює на вашому ПК з Windows, планшет відкриває її в браузері.
+
+Тут лише **релізи** (сама програма розробляється окремо).
+
+**[⬇ Завантажити останню версію](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — файл
+`Streamler-<версія>.zip`.
+
+### Встановлення
+
+1. **Перед розпакуванням:** правою кнопкою на zip-файлі → **Властивості** → внизу **Розблокувати** → **OK**.
+2. Розпакуйте в папку, де є право запису, наприклад `D:\Streamler` (не в `C:\Program Files`).
+3. Запустіть **Streamler.exe**: значок з’явиться в треї біля годинника. Меню значка → **Запустити сервер**; коли Windows
+   спитає про брандмауер, дозвольте **Приватні мережі**. **Адреса для планшета** покаже, що відкрити на планшеті,
+   **Підключити пристрій** дасть PIN.
+4. Якщо Windows пише «Windows захистив ваш ПК»: **Докладніше** → **Усе одно запустити** (програма не підписана).
+
+Потрібні Windows 10 або 11 (64-біт) і .NET Framework 4.8 (є у Windows). Node.js іде разом зі Streamler.
+
+### Оновлення
+
+Ваші дані (налаштування, входи, звуки, статистика, підключені планшети) лежать у `data\` поруч зі `Streamler.exe`;
+оновлення їх ніколи не чіпає. Трей сам перевіряє нову версію (меню → **Перевірити оновлення**) і встановлює її; доти
+оновлюйте вручну: вийдіть зі Streamler, розблокуйте й розпакуйте новий zip поверх старої папки.
+
+### Файли релізу
+
+| Файл | Що це |
+|---|---|
+| `Streamler-<версія>.zip` | усе разом: **завантажуйте цей** |
+| `app-<версія>.zip` | усе, крім Node.js: це трей завантажує для оновлення |
+| `node-<версія>.zip` | лише Node.js: завантажується, тільки коли змінилася його версія |
+| `latest.json`, `latest.json.sig` | те, що читає трей: версія, частини з SHA-256, що нового; з підписом (непідписане трей не приймає) |
+
+### Зв’язок
+
+- Discord: https://discord.gg/bn7B4Tg6h3
+- Пошта: streamlersupport@gmail.com
