@@ -9,7 +9,7 @@ This repository holds **only the releases** (the program itself is developed els
 **[⬇ Download the latest version](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — the file
 `Streamler-<version>.zip`.
 
-<img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#українською)
+<img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#-українською)
 
 ## Install
 
