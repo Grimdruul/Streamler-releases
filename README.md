@@ -1,3 +1,5 @@
+<img src="assets/icon.svg" width="72" height="72" alt="Streamler" align="right">
+
 # Streamler — releases
 
 **Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
@@ -37,6 +39,13 @@ program and of the data is made first (tray → **Settings** → **Go back to th
 | `app-<version>.zip` | everything but Node.js: what the tray downloads for an update |
 | `node-<version>.zip` | Node.js alone: downloaded only when its version changes |
 | `latest.json`, `latest.json.sig` | what the tray reads: the version, the parts with their SHA-256, what is new; signed (the tray refuses anything unsigned) |
+
+## Support Streamler
+
+Streamler is free, monetised streams included, and stays free. If it helps your streams and you would like to thank the
+author, you can buy him a coffee — entirely voluntary, nothing in the program depends on it.
+
+<a href="https://ko-fi.com/streamler"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" height="36" alt="Support Streamler on Ko-fi"></a>
 
 ## Contact
 
@@ -84,6 +93,13 @@ Monobank, замовлення музики, розіграш, спінер, л�
 | `app-<версія>.zip` | усе, крім Node.js: це трей завантажує для оновлення |
 | `node-<версія>.zip` | лише Node.js: завантажується, тільки коли змінилася його версія |
 | `latest.json`, `latest.json.sig` | те, що читає трей: версія, частини з SHA-256, що нового; з підписом (непідписане трей не приймає) |
+
+### Підтримати Streamler
+
+Streamler безкоштовний, зокрема для монетизованих етерів, і таким залишиться. Якщо він допомагає вашим етерам і ви хочете
+подякувати автору, можна купити йому каву — лише за бажанням, у програмі від цього нічого не залежить.
+
+<a href="https://ko-fi.com/streamler"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" height="36" alt="Підтримати Streamler на Ko-fi"></a>
 
 ### Зв’язок
 
