@@ -47,8 +47,17 @@ author, you can buy him a coffee — entirely voluntary, nothing in the program 
 
 <a href="https://ko-fi.com/streamler"><img src="assets/kofi-en.png" height="44" alt="Support Streamler on Ko-fi"></a>
 
+## For streamers
+
+If Streamler helps your streams, you can tell your viewers: a ready panel for your Twitch channel (Ukrainian and English,
+purple and dark) with the text and the link — **[⬇ Streamler-Twitch-kit.zip](https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip)**.
+The README inside says how to add it under your stream. Entirely voluntary.
+
+<img src="assets/twitch/streamler-panel-en-purple.png" width="320" alt="My stream runs on Streamler"> <img src="assets/twitch/streamler-panel-en-dark.png" width="320" alt="My stream runs on Streamler">
+
 ## Contact
 
+- Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/bn7B4Tg6h3
 - Mail: streamlersupport@gmail.com
 
@@ -101,7 +110,16 @@ Streamler безкоштовний, зокрема для монетизован
 
 <a href="https://ko-fi.com/streamler"><img src="assets/kofi-uk.png" height="44" alt="Підтримати Streamler на Ko-fi"></a>
 
+### Для стримерів
+
+Якщо Streamler допомагає вашим етерам, можна розповісти про нього глядачам: готова панель для вашого каналу Twitch
+(українською й англійською, фіолетова й темна) з текстом і посиланням — **[⬇ Streamler-Twitch-kit.zip](https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip)**.
+Як додати її під етер, написано у файлі ПРОЧИТАЙ.txt усередині. Лише за бажанням.
+
+<img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Мій етер керується зі Streamler"> <img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Мій етер керується зі Streamler">
+
 ### Зв’язок
 
+- Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/bn7B4Tg6h3
 - Пошта: streamlersupport@gmail.com
