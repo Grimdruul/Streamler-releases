@@ -55,7 +55,9 @@ If Streamler helps your streams, you can tell your viewers: a ready panel for yo
 purple and dark) with the text and the link — **[⬇ Streamler-Twitch-kit.zip](https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip)**.
 The README inside says how to add it under your stream. Entirely voluntary.
 
-<img src="assets/twitch/streamler-panel-en-purple.png" width="320" alt="My stream runs on Streamler"> <img src="assets/twitch/streamler-panel-en-dark.png" width="320" alt="My stream runs on Streamler">
+<a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-purple.png" width="320" alt="Download the Streamler panels for Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-dark.png" width="320" alt="Download the Streamler panels for Twitch"></a>
+
+Click a panel to download the kit.
 
 ## Contact
 
@@ -118,7 +120,9 @@ Streamler безкоштовний, зокрема для монетизован
 (українською й англійською, фіолетова й темна) з текстом і посиланням — **[⬇ Streamler-Twitch-kit.zip](https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip)**.
 Як додати її під етер, написано у файлі ПРОЧИТАЙ.txt усередині. Лише за бажанням.
 
-<img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Мій етер керується зі Streamler"> <img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Мій етер керується зі Streamler">
+<a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a>
+
+Натисніть на плашку, щоб завантажити набір.
 
 ### Зв’язок
 
