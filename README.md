@@ -45,7 +45,7 @@ program and of the data is made first (tray → **Settings** → **Go back to th
 Streamler is free, monetised streams included, and stays free. If it helps your streams and you would like to thank the
 author, you can buy him a coffee — entirely voluntary, nothing in the program depends on it.
 
-<a href="https://ko-fi.com/streamler"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" height="36" alt="Support Streamler on Ko-fi"></a>
+<a href="https://ko-fi.com/streamler"><img src="assets/kofi-en.png" height="44" alt="Support Streamler on Ko-fi"></a>
 
 ## Contact
 
@@ -99,7 +99,7 @@ Monobank, замовлення музики, розіграш, спінер, л�
 Streamler безкоштовний, зокрема для монетизованих етерів, і таким залишиться. Якщо він допомагає вашим етерам і ви хочете
 подякувати автору, можна купити йому каву — лише за бажанням, у програмі від цього нічого не залежить.
 
-<a href="https://ko-fi.com/streamler"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" height="36" alt="Підтримати Streamler на Ko-fi"></a>
+<a href="https://ko-fi.com/streamler"><img src="assets/kofi-uk.png" height="44" alt="Підтримати Streamler на Ko-fi"></a>
 
 ### Зв’язок
 
