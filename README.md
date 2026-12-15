@@ -2,6 +2,8 @@
 
 # Streamler — releases
 
+**Stream like you mean it.** · **Етерь на повну.**
+
 **Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
 Monobank donations, music requests, a giveaway, a spinner, counters and more — on a tablet next to your PC, over your home
 network. The program runs on your Windows PC; the tablet opens it in the browser.
