@@ -64,6 +64,7 @@ Click a panel to download the kit.
 - Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/bn7B4Tg6h3
 - Mail: streamlersupport@gmail.com
+- Brand book (colours, fonts, logo, sizes): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
 
 ---
 
@@ -129,3 +130,4 @@ Streamler безкоштовний, зокрема для монетизован
 - Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/bn7B4Tg6h3
 - Пошта: streamlersupport@gmail.com
+- Брендбук (кольори, шрифти, логотип, розміри): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
