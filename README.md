@@ -29,9 +29,12 @@ Needs Windows 10 or 11 (64-bit) and .NET Framework 4.8 (part of Windows). Node.j
 ## Updates
 
 Your data (settings, sign-ins, sounds, statistics, paired tablets) is in `data\` next to `Streamler.exe`; an update never
-touches it. The tray checks for a new version once a week (a blue dot on its icon) and on demand: menu → **Check for
-updates** → **Download and install** → **Install now**. Streamler closes, updates itself and starts again; a backup of the
-program and of the data is made first (tray → **Settings** → **Go back to the previous version** brings it back).
+touches it. Once a day the tray checks for a new version by itself; then its menu says **● Update to …** (a dot on the
+icon too). The click shows what is new; **Update** downloads the files while the server works, then asks: stop the server and
+update (about a minute), or at the next start. On air the server is never stopped. A backup of the program and of the data is
+made first (tray → **Settings** → **Go back to the previous version** brings it back).
+
+Up to version 1.0.7 the menu item is **Check for updates**.
 
 ## The files of a release
 
@@ -95,9 +98,12 @@ Monobank, замовлення музики, розіграш, спінер, л�
 ### Оновлення
 
 Ваші дані (налаштування, входи, звуки, статистика, підключені планшети) лежать у `data\` поруч зі `Streamler.exe`;
-оновлення їх ніколи не чіпає. Трей раз на тиждень сам перевіряє нову версію (синя крапка на значку) і на вимогу: меню →
-**Перевірити оновлення** → **Завантажити й встановити** → **Встановити зараз**. Streamler закриється, оновиться й запуститься
-знову; перед цим робиться резервна копія програми й даних (трей → **Налаштування** → **Повернути попередню версію** поверне її).
+оновлення їх ніколи не чіпає. Раз на день трей сам перевіряє нову версію; тоді в його меню з’являється **● Оновити до …**
+(і крапка на значку). Натисніть, щоб побачити, що нового; **Оновити** завантажує файли, поки сервер працює, а потім питає:
+зупинити сервер і оновити (приблизно хвилина) чи при наступному запуску. На етері сервер не зупиняється. Перед цим робиться
+резервна копія програми й даних (трей → **Налаштування** → **Повернути попередню версію** поверне її).
+
+До версії 1.0.7 включно пункт меню зветься **Перевірити оновлення**.
 
 ### Файли релізу
 
