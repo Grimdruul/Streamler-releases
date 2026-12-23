@@ -30,6 +30,9 @@ section { padding: 72px 0; scroll-margin-top: 40px; }
 .btn:hover { border-color: var(--soft); }
 .btn.main { background: var(--brand); border-color: var(--brand); color: #fff; }
 .btn.main:hover { background: #6b51ec; }
+/* the download is the only green button (the Twitch panel too: dev/brand/make-twitch.mjs) */
+.btn.get { background: #177a3e; border-color: #177a3e; color: #fff; }
+.btn.get:hover { background: #1a8a45; }
 .btn.small { min-height: 44px; padding: 0 16px; font-size: 15px; }
 
 .hero { padding: 64px 0 40px; }
