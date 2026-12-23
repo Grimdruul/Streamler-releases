@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Streamler · Chat</title>
+<!-- The chat overlay: OBS shows it as a Browser source of the Streamler scene (lib/chat-overlay.ts). -->
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: transparent; overflow: hidden; }
+  /* Newest at the bottom: the box sits at the bottom and grows upwards; newest on top: at the top, growing down. */
+  #box { position: absolute; left: 0; right: 0; bottom: 0; box-sizing: border-box; max-height: 100%; overflow: hidden; padding: 0.35em; border-radius: 0.45em; color: var(--fg); font-family: var(--font), 'Segoe UI Emoji', sans-serif; font-size: var(--size); font-weight: var(--weight); line-height: 1.3; opacity: 0; transition: opacity 0.45s ease; text-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: flex-end; }
+  #box.top { top: 0; bottom: auto; justify-content: flex-start; }
+  #box.on { opacity: 1; }
+  /* "Fade out at the edge": the messages melt away where they leave the frame (the top; with newest on top, the bottom). */
+  #frame { position: absolute; inset: 0; --edge: 20%; }
+  #frame.edge { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--edge)); mask-image: linear-gradient(to bottom, transparent 0, #000 var(--edge)); }
+  #frame.edge.top { -webkit-mask-image: linear-gradient(to top, transparent 0, #000 var(--edge)); mask-image: linear-gradient(to top, transparent 0, #000 var(--edge)); }
+  #list { display: flex; flex-direction: column; }
+  .msg { box-sizing: border-box; margin-top: 0.25em; padding: 0.25em 0.45em; border-radius: 0.3em; background: var(--rowBg); overflow: hidden; overflow-wrap: anywhere; transition: max-height 0.35s ease, margin 0.35s ease, padding 0.35s ease, opacity 0.35s ease, transform 0.35s ease; }
+  #box.top .msg { margin-top: 0; margin-bottom: 0.25em; }
+  .msg.enter { opacity: 0; transform: translateY(0.5em); }
+  #box.top .msg.enter { transform: translateY(-0.5em); }
+  .msg.leave { opacity: 0; max-height: 0 !important; margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0; }
+  .msg.slow { transition-duration: 0.8s; }
+  .msg.nick-line .body { margin-top: 0.1em; }
+  .time { opacity: 0.65; font-size: 0.75em; font-weight: 500; margin-right: 0.4em; font-variant-numeric: tabular-nums; }
+  .ico { width: 1em; height: 1em; vertical-align: -0.12em; margin-right: 0.3em; object-fit: contain; }
+  .chip { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75em; height: 1.2em; padding: 0 0.15em; margin-right: 0.3em; vertical-align: -0.15em; border-radius: 0.2em; font: 800 0.62em/1 Arial, sans-serif; text-shadow: none; }
+  .nick { font-weight: 800; }
+  .emote { height: 1.6em; vertical-align: middle; margin: -0.3em 0.05em; filter: var(--svgShadow); }
+  .gif { display: block; max-width: 100%; max-height: 33vh; margin-top: 0.25em; border-radius: 0.3em; }
+</style>
+</head>
+<body>
+<div id="frame"><div id="box"><div id="list"></div></div></div>
+<script src="../overlay-events.js"></script>
+<script src="common.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

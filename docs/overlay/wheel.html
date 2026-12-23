@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Streamler · Wheel</title>
+<!-- The wheel overlay ("Спінер"): OBS shows it as a Browser source of the Streamler scene (lib/wheel.ts). -->
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: transparent; overflow: hidden; }
+  #box { position: absolute; inset: 0; opacity: 0; transition: opacity 0.45s ease; border-radius: 18px; }
+  #box.on { opacity: 1; }
+  #wheel, #fx { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #fx { pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="box"><canvas id="wheel"></canvas></div>
+<canvas id="fx"></canvas>
+<script src="../overlay-events.js"></script>
+<script src="common.js"></script>
+<script src="wheel.js"></script>
+</body>
+</html>

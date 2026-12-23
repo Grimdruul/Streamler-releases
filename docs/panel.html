@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Streamler demo panel</title>
+<style>html, body { margin: 0; height: 100%; background: #0e0e10; } #app { height: 100%; }
+.tour-tap { position: fixed; z-index: 99999; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; border: 3px solid #fff; background: rgba(255,255,255,.28); pointer-events: none; animation: tour-tap .9s ease-out both; }
+@keyframes tour-tap { 0% { transform: scale(1.7); opacity: 0; } 30% { transform: scale(.8); opacity: 1; } 100% { transform: scale(1.35); opacity: 0; } }</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="dc-lite.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

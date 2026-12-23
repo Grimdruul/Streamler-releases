@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Streamler · Counters</title>
+<!-- The counters overlay: OBS shows it as a Browser source of the Streamler scene (lib/counters-overlay.ts). -->
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+  #box { box-sizing: border-box; display: inline-flex; flex-direction: column; max-width: 100%; padding: 0.3em; border-radius: 0.45em; color: var(--fg); font-family: var(--font), sans-serif; font-size: var(--size); font-weight: var(--weight); line-height: 1.25; opacity: 0; transform: translateY(-0.3em); transition: opacity 0.45s ease, transform 0.45s ease; text-shadow: var(--shadow); }
+  #box.on { opacity: 1; transform: none; }
+  /* A long name goes on to a second line (0.42.137, the owner: «Збиті гелікоптери» was cut off): the row grows; max-height
+     is what slides in and out. */
+  .row { box-sizing: border-box; display: flex; align-items: center; gap: 0.45em; min-height: 1.8em; max-height: 6em; margin-bottom: 0.22em; padding: 0.15em 0.5em; border-radius: 0.3em; background: var(--rowBg); overflow: hidden; transition: max-height 0.4s ease, min-height 0.4s ease, padding 0.4s ease, margin 0.4s ease, opacity 0.4s ease, transform 0.4s ease; }
+  .row:last-child { margin-bottom: 0; }
+  .row.enter { min-height: 0; max-height: 0; padding-top: 0; padding-bottom: 0; margin-bottom: 0; opacity: 0; transform: translateY(-0.4em); }
+  .row.leave { min-height: 0; max-height: 0; padding-top: 0; padding-bottom: 0; margin-bottom: 0; opacity: 0; }
+  .emoji { width: 1.3em; text-align: center; flex-shrink: 0; }
+  .pic { width: 1.3em; height: 1.3em; object-fit: contain; flex-shrink: 0; filter: var(--svgShadow); }
+  .name { min-width: 0; flex: 1 1 auto; overflow-wrap: break-word; }
+  .name::after { content: ':'; }
+  .val { color: var(--val, var(--fg)); margin-left: 0.15em; font-weight: 800; font-variant-numeric: tabular-nums; flex-shrink: 0; display: inline-block; transition: transform 0.25s ease; }
+  /* A changed value jumps a little. */
+  .val.bump { transform: scale(1.3); }
+</style>
+</head>
+<body>
+<div id="box"></div>
+<script src="../overlay-events.js"></script>
+<script src="common.js"></script>
+<script src="counters.js"></script>
+</body>
+</html>

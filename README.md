@@ -1,8 +1,12 @@
 <img src="assets/icon.svg" width="72" height="72" alt="Streamler" align="right">
 
-# Streamler — releases
+# Streamler
 
 **Stream like you mean it.** · **Етерь на повну.**
+
+<a href="https://grimdruul.github.io/Streamler-releases/?lang=en"><img src="assets/demo/hero.gif" alt="A key pressed on the tablet changes the scene in OBS; a donation shows on stream" width="880"></a>
+
+<a href="https://grimdruul.github.io/Streamler-releases/?lang=en#demo"><img src="assets/demo/try-en.svg" height="52" alt="Try the panel in your browser"></a> <a href="https://grimdruul.github.io/Streamler-releases/?lang=uk#demo"><img src="assets/demo/try-uk.svg" height="52" alt="Спробувати пульт у браузері"></a>
 
 **Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
 Monobank donations, music requests, a giveaway, a spinner, counters and more — on a tablet next to your PC, over your home
@@ -14,6 +18,15 @@ This repository holds **only the releases** (the program itself is developed els
 `Streamler-<version>.zip`.
 
 <img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#-українською)
+
+## What it does
+
+| | |
+|---|---|
+| **OBS on keys**<br><img src="assets/demo/obs.gif" alt="OBS on keys" width="400"> | **Chat and moderation**<br><img src="assets/demo/chat.gif" alt="Chat and moderation" width="400"> |
+| **Monobank donations**<br><img src="assets/demo/donation.gif" alt="Monobank donations" width="400"> | **Music from the chat**<br><img src="assets/demo/music.gif" alt="Music from the chat" width="400"> |
+
+The whole panel in a minute: **[▶ the video](https://grimdruul.github.io/Streamler-releases/?lang=en#film)**.
 
 ## Install
 
@@ -64,6 +77,7 @@ Click a panel to download the kit.
 
 ## Contact
 
+- Site: https://grimdruul.github.io/Streamler-releases/?lang=en
 - Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/UXQdsu6BWs
 - Mail: streamlersupport@gmail.com
@@ -73,7 +87,7 @@ Click a panel to download the kit.
 
 ## <img src="assets/flags/ua.svg" height="14" alt=""> Українською
 
-[<img src="assets/flags/gb.svg" height="14" alt=""> English ↑](#streamler--releases)
+[<img src="assets/flags/gb.svg" height="14" alt=""> English ↑](#streamler)
 
 **Streamler** — панель для етерів на Twitch на планшеті: чат із модерацією, керування OBS, оверлеї, нагороди, донати
 Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті поруч із ПК, через вашу домашню мережу.
@@ -83,6 +97,15 @@ Monobank, замовлення музики, розіграш, спінер, л�
 
 **[⬇ Завантажити останню версію](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — файл
 `Streamler-<версія>.zip`.
+
+**[▶ Спробувати пульт у браузері](https://grimdruul.github.io/Streamler-releases/?lang=uk#demo)** · **[▶ відео на хвилину](https://grimdruul.github.io/Streamler-releases/?lang=uk#film)**
+
+### Що вміє
+
+| | |
+|---|---|
+| **OBS клавішами**<br><img src="assets/demo/obs.gif" alt="OBS клавішами" width="400"> | **Чат і модерація**<br><img src="assets/demo/chat.gif" alt="Чат і модерація" width="400"> |
+| **Донати Monobank**<br><img src="assets/demo/donation.gif" alt="Донати Monobank" width="400"> | **Музика з чату**<br><img src="assets/demo/music.gif" alt="Музика з чату" width="400"> |
 
 ### Встановлення
 
@@ -133,6 +156,7 @@ Streamler безкоштовний, зокрема для монетизован
 
 ### Зв’язок
 
+- Сайт: https://grimdruul.github.io/Streamler-releases/
 - Twitch: https://www.twitch.tv/streamler_app
 - Discord: https://discord.gg/UXQdsu6BWs
 - Пошта: streamlersupport@gmail.com
