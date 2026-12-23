@@ -21,7 +21,9 @@ This repository holds **only the releases** (the program itself is developed els
 
 ## The whole panel in a minute
 
-https://github.com/user-attachments/assets/e10a2e1c-76b2-4394-8f99-200f552f2923
+https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
+
+<sub>GitHub starts it muted: turn the sound on in the player.</sub>
 
 ## What it does
 
@@ -104,7 +106,9 @@ Monobank, замовлення музики, розіграш, спінер, л�
 
 ### Увесь пульт за хвилину
 
-https://github.com/user-attachments/assets/e10a2e1c-76b2-4394-8f99-200f552f2923
+https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
+
+<sub>GitHub вмикає відео без звуку: увімкніть його в плеєрі.</sub>
 
 ### Що вміє
 
