@@ -118,7 +118,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0; color: var(--dim); 
 footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; }
 footer .wrap > :first-child { margin-right: auto; }
 
-@media (max-width: 1020px) {
+@media (max-width: 1180px) {
   .hero .wrap, .duo, .feat, .feat:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .feat:nth-of-type(even) .txt { order: 0; }
   .duo { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
@@ -127,6 +127,21 @@ footer .wrap > :first-child { margin-right: auto; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .more { grid-template-columns: minmax(0, 1fr); }
   .top nav { display: none; }
+}
+/* One column: the picture over the tablet. */
+@media (max-width: 1180px) {
+  /* The picture stays in sight while the keys below are pressed; the scenes' list is left out, the levels go in one row. */
+  .obs { position: sticky; top: 64px; z-index: 5; }
+  .desk { grid-template-columns: 1fr; font-size: 13px; }
+  .desk > div:first-child, .desk b { display: none; }
+  .desk > div + div { border: 0; padding: 7px 12px 9px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .mix { grid-template-columns: 1fr; gap: 3px; min-height: 0; }
+  .mix .bar { height: 6px; }
+}
+@media (min-width: 561px) and (max-width: 1180px) {
+  .obs, .tablet { width: min(100%, 600px); margin: 0 auto; }
+  .tablet { width: min(100%, 860px); }
+  .label { justify-content: center; } .tell { justify-content: center; } .tries { justify-content: center; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
@@ -137,13 +152,6 @@ footer .wrap > :first-child { margin-right: auto; }
   .steps { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .more div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .tablet { padding: 7px; border-radius: 16px; }
-  /* The picture stays in sight while the keys below are pressed; the scenes' list is left out, the levels go in one row. */
-  .obs { position: sticky; top: 64px; z-index: 5; }
-  .desk { grid-template-columns: 1fr; font-size: 13px; }
-  .desk > div:first-child, .desk b { display: none; }
-  .desk > div + div { border: 0; padding: 7px 12px 9px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .mix { grid-template-columns: 1fr; gap: 3px; min-height: 0; }
-  .mix .bar { height: 6px; }
   .top .wrap { gap: 10px; }
   .top .btn { padding: 0 12px; }
 }
