@@ -4,9 +4,11 @@
 
 **Stream like you mean it.** · **Етерь на повну.**
 
+<img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#-українською)
+
 <a href="https://grimdruul.github.io/Streamler-releases/?lang=en"><img src="assets/demo/hero.gif" alt="A key pressed on the tablet changes the scene in OBS; a donation shows on stream" width="880"></a>
 
-<a href="https://grimdruul.github.io/Streamler-releases/?lang=en#demo"><img src="assets/demo/try-en.svg" height="52" alt="Try the panel in your browser"></a> <a href="https://grimdruul.github.io/Streamler-releases/?lang=uk#demo"><img src="assets/demo/try-uk.svg" height="52" alt="Спробувати пульт у браузері"></a>
+<a href="https://grimdruul.github.io/Streamler-releases/?lang=en#demo"><img src="assets/demo/try-en.png" height="44" alt="Try in your browser"></a>&nbsp;&nbsp;<a href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><img src="assets/demo/get-en.png" height="44" alt="Download for Windows"></a>
 
 **Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
 Monobank donations, music requests, a giveaway, a spinner, counters and more — on a tablet next to your PC, over your home
@@ -17,7 +19,9 @@ This repository holds **only the releases** (the program itself is developed els
 **[⬇ Download the latest version](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — the file
 `Streamler-<version>.zip`.
 
-<img src="assets/flags/gb.svg" height="14" alt=""> English · [<img src="assets/flags/ua.svg" height="14" alt=""> Українською ↓](#-українською)
+## The whole panel in a minute
+
+https://github.com/user-attachments/assets/e10a2e1c-76b2-4394-8f99-200f552f2923
 
 ## What it does
 
@@ -25,8 +29,6 @@ This repository holds **only the releases** (the program itself is developed els
 |---|---|
 | **OBS on keys**<br><img src="assets/demo/obs.gif" alt="OBS on keys" width="400"> | **Chat and moderation**<br><img src="assets/demo/chat.gif" alt="Chat and moderation" width="400"> |
 | **Monobank donations**<br><img src="assets/demo/donation.gif" alt="Monobank donations" width="400"> | **Music from the chat**<br><img src="assets/demo/music.gif" alt="Music from the chat" width="400"> |
-
-The whole panel in a minute: **[▶ the video](https://grimdruul.github.io/Streamler-releases/?lang=en#film)**.
 
 ## Install
 
@@ -98,7 +100,11 @@ Monobank, замовлення музики, розіграш, спінер, л�
 **[⬇ Завантажити останню версію](https://github.com/Grimdruul/Streamler-releases/releases/latest)** — файл
 `Streamler-<версія>.zip`.
 
-**[▶ Спробувати пульт у браузері](https://grimdruul.github.io/Streamler-releases/?lang=uk#demo)** · **[▶ відео на хвилину](https://grimdruul.github.io/Streamler-releases/?lang=uk#film)**
+<a href="https://grimdruul.github.io/Streamler-releases/?lang=uk#demo"><img src="assets/demo/try-uk.png" height="44" alt="Спробувати в браузері"></a>&nbsp;&nbsp;<a href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><img src="assets/demo/get-uk.png" height="44" alt="Завантажити для Windows"></a>
+
+### Увесь пульт за хвилину
+
+https://github.com/user-attachments/assets/e10a2e1c-76b2-4394-8f99-200f552f2923
 
 ### Що вміє
 
