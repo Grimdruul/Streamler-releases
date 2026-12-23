@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="uk" data-l="uk">
+<head>
+<meta charset="utf-8">
+<title>Streamler — пульт етеру</title>
+<meta name="claude:search" content="Streamler: a free tablet control panel for Twitch streams, with a live demo panel. Безкоштовний пульт етеру Twitch на планшеті: OBS, чат, донати, музика, спробувати пульт у браузері.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Безкоштовний пульт етеру Twitch на планшеті: сцени OBS, чат із модерацією, донати й музика. Спробуйте пульт просто в браузері.">
+<meta property="og:title" content="Streamler — Етерь на повну">
+<meta property="og:description" content="Пульт етеру Twitch на планшеті. Stream control on your tablet: try the panel in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grimdruul.github.io/Streamler-releases/">
+<meta property="og:image" content="https://grimdruul.github.io/Streamler-releases/media/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><img src="icon.svg" alt="">Streamler</a>
+  <nav>
+    <a href="#demo"><span lang="uk">Спробувати</span><span lang="en">Try it</span></a>
+    <a href="#can"><span lang="uk">Що вміє</span><span lang="en">Features</span></a>
+    <a href="#install"><span lang="uk">Встановлення</span><span lang="en">Install</span></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Мова / Language"><button type="button" data-lang="uk" aria-pressed="true">UK</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  <a class="btn main small" href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><span lang="uk">Завантажити</span><span lang="en">Download</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1><span lang="uk">Етерь на повну</span><span lang="en">Stream like you mean it</span></h1>
+    <p class="what"><span lang="uk">Streamler — пульт етеру Twitch на вашому планшеті. Сцени OBS, чат із модерацією, донати й музика під рукою, а гра лишається на весь екран.</span><span lang="en">Streamler turns your tablet into a control panel for your Twitch stream. OBS scenes, chat moderation, donations and music at hand, while the game stays full screen.</span></p>
+    <div class="acts">
+      <a class="btn main" href="#demo"><span lang="uk">Спробувати пульт</span><span lang="en">Try the panel</span></a>
+      <a class="btn" href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><span lang="uk">Завантажити для Windows</span><span lang="en">Download for Windows</span></a>
+    </div>
+    <p class="note"><span lang="uk">Безкоштовно, зокрема для монетизованих етерів. Зроблено в Україні.</span><span lang="en">Free, monetised streams included. Made in Ukraine.</span></p>
+  </div>
+  <video id="hero" muted loop playsinline preload="metadata" aria-label="Streamler: планшет керує OBS / the tablet controls OBS"></video>
+</div></section>
+
+<section class="demo" id="demo"><div class="wrap">
+  <div class="demo-head">
+    <div>
+      <h2><span lang="uk">Потисніть самі</span><span lang="en">Press the keys yourself</span></h2>
+      <p class="lead"><span lang="uk">Це справжній пульт із вигаданим чатом. Тисніть на планшеті й дивіться, що змінюється на етері.</span><span lang="en">This is the real panel with a made-up chat. Press something on the tablet and watch the stream change.</span></p>
+    </div>
+    <button class="btn small" type="button" id="tour" aria-pressed="false"><span lang="uk">Автопоказ</span><span lang="en">Auto tour</span></button>
+  </div>
+  <div class="duo">
+    <div>
+      <div class="label"><span lang="uk">Ваш планшет</span><span lang="en">Your tablet</span><i><span lang="uk">демо</span><span lang="en">demo</span></i></div>
+      <div class="tablet"><div class="fit" id="fit"><iframe id="panel" title="Streamler demo"></iframe></div></div>
+    </div>
+    <div class="side">
+      <div class="label"><span lang="uk">Що бачать глядачі</span><span lang="en">What viewers see</span></div>
+      <div class="obs">
+        <div class="stage" id="stage"><div class="world" id="world">
+          <div class="scene on" data-scene="Gameplay"><canvas id="game" width="320" height="180" aria-hidden="true"></canvas><div class="cam"><svg viewBox="0 0 380 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="380" height="250" fill="#1b1533"/><path d="M0 0H380V160Q190 206 0 160Z" fill="#2a2050"/><rect x="22" y="24" width="92" height="58" rx="8" fill="#3a2b78"/><path d="M22 66 52 44 74 58 96 38 114 52V74a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8Z" fill="#ff5fd2" opacity=".55"/><use href="#person" transform="translate(196 44)"/></svg></div></div>
+          <div class="scene" data-scene="Just Chatting"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><filter id="neon" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter><g id="person">
+              <path d="M-50 60C-66 20-54-28 0-32S66 20 50 60C56 78 58 90 50 104L43 97 38 112 30 102H-30L-38 112-43 97-50 104C-58 90-56 78-50 60Z" fill="#b8481c"/>
+              <path d="M-108 240C-108 164-66 140-30 134H30C66 140 108 164 108 240Z" fill="#241a45"/><path d="M-30 134Q0 164 30 134L40 142Q0 186-40 142Z" fill="#3b2b74"/><path d="M-6 172V240M6 172V240" stroke="#ffd34d" stroke-width="3" opacity=".8"/>
+              <path d="M-22 100H22V142Q0 160-22 142Z" fill="#dca27f"/><path d="M-46 52C-46 18-26 6 0 6S46 18 46 52C46 90 22 116 0 116S-46 90-46 52Z" fill="#f3c4a2"/>
+              <path d="M-52 74C-60 20-34-18 4-16S60 20 52 74C48 54 42 42 34 32C14 40-6 30-14 18C-20 36-40 44-52 74Z" fill="#d9622b"/><path d="M-14 18C-8 4 10-4 22-4" fill="none" stroke="#f08a4b" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="-18" cy="62" rx="5.5" ry="7" fill="#33204f"/><ellipse cx="18" cy="62" rx="5.5" ry="7" fill="#33204f"/><circle cx="-16" cy="59" r="2" fill="#fff"/><circle cx="20" cy="59" r="2" fill="#fff"/>
+              <path d="M-27 47Q-18 42-10 46M10 46Q18 42 27 47" fill="none" stroke="#b8481c" stroke-width="4" stroke-linecap="round"/><path d="M-10 90Q0 99 10 90" fill="none" stroke="#a3543f" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M-60 60C-64-42 64-42 60 60" fill="none" stroke="#17131f" stroke-width="13"/>
+              <path d="M-49-2C-58-30-52-46-42-46S-22-36-18-21ZM49-2C58-30 52-46 42-46S22-36 18-21Z" fill="#17131f"/>
+              <g class="neon"><g filter="url(#neon)" fill="none" stroke-width="9" stroke-linecap="round"><path d="M-44-9C-50-28-46-37-41-37S-29-30-25-20M44-9C50-28 46-37 41-37S29-30 25-20" stroke="#ff5fd2"/><circle cx="-62" cy="68" r="14" stroke="#8f6bff"/><circle cx="62" cy="68" r="14" stroke="#8f6bff"/></g></g>
+              <rect x="-76" y="42" width="27" height="52" rx="13" fill="#221a33"/><rect x="49" y="42" width="27" height="52" rx="13" fill="#221a33"/>
+              <g class="line" fill="none" stroke-width="3.5" stroke-linecap="round"><path d="M-44-9C-50-28-46-37-41-37S-29-30-25-20M44-9C50-28 46-37 41-37S29-30 25-20" stroke="#ff8be0"/><path d="M-63 54V82M63 54V82" stroke="#b39bff"/></g>
+              <path d="M-62 92C-54 116-36 120-20 112" fill="none" stroke="#17131f" stroke-width="6" stroke-linecap="round"/><circle cx="-18" cy="111" r="6" fill="#17131f"/></g></defs>
+            <rect width="1600" height="900" fill="#241d47"/><rect y="700" width="1600" height="200" fill="#171230"/>
+            <g transform="translate(-500 0)"><rect x="1090" y="150" width="330" height="210" rx="10" fill="#5a3fe0"/><path d="M1090 310 1190 232 1262 284 1332 214 1420 290V350a10 10 0 0 1-10 10H1100a10 10 0 0 1-10-10Z" fill="#8f78ff"/>
+            <rect x="1090" y="430" width="380" height="14" rx="4" fill="#4b3d86"/><rect x="1110" y="380" width="24" height="50" fill="#ffd34d"/><rect x="1138" y="366" width="20" height="64" fill="#ff4d5e"/><rect x="1162" y="376" width="28" height="54" fill="#efeff1"/><circle cx="1400" cy="402" r="28" fill="#3fce78"/>
+            </g>
+            <use href="#person" transform="translate(1290 300) scale(2.7)"/></svg></div>
+          <div class="scene" data-scene="BRB"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="900" fill="#4a32c8"/><circle cx="1360" cy="120" r="380" fill="#5a3fe0"/><circle cx="170" cy="860" r="330" fill="#3c27ab"/></svg><div class="big"><span lang="uk">Скоро повернуся</span><span lang="en">Be right back</span><small><span lang="uk">за чаєм і одразу назад</span><span lang="en">just getting some tea</span></small></div></div>
+          <div class="now off" id="now"></div>
+          <iframe class="ov" id="ov-chat" title="chat overlay" tabindex="-1"></iframe>
+          <iframe class="ov" id="ov-counters" title="counters overlay" tabindex="-1"></iframe>
+          <iframe class="ov" id="ov-wheel" title="spinner overlay" tabindex="-1"></iframe>
+          <iframe class="ov" id="ov-alerts" title="donation alert overlay" tabindex="-1"></iframe>
+        </div></div>
+        <div class="desk">
+          <div><b><span lang="uk">Сцени OBS</span><span lang="en">OBS scenes</span></b><ul id="scenes"><li data-scene="Gameplay"><span lang="uk">Гра</span><span lang="en">Game</span></li><li data-scene="Just Chatting"><span lang="uk">Розмова</span><span lang="en">Talk</span></li><li data-scene="BRB"><span lang="uk">Перерва</span><span lang="en">Break</span></li></ul></div>
+          <div><b><span lang="uk">Звук OBS</span><span lang="en">OBS audio</span></b>
+            <div class="mix" data-mix="mic"><span><span lang="uk">Мікрофон</span><span lang="en">Mic</span></span><div class="bar"><span></span></div></div>
+            <div class="mix" data-mix="game"><span><span lang="uk">Гра</span><span lang="en">Game</span></span><div class="bar"><span></span></div></div>
+            <div class="mix" data-mix="music"><span><span lang="uk">Музика</span><span lang="en">Music</span></span><div class="bar"><span></span></div></div>
+          </div>
+        </div>
+      </div>
+      <p class="tell" id="tell" aria-live="polite"></p>
+      <div class="tries">
+        <button class="btn small" type="button" data-do="donation"><span lang="uk">Надіслати донат</span><span lang="en">Send a donation</span></button>
+        <button class="btn small" type="button" data-do="scene"><span lang="uk">Змінити сцену</span><span lang="en">Switch the scene</span></button>
+        <button class="btn small" type="button" data-do="mute"><span lang="uk">Вимкнути звук гри</span><span lang="en">Mute the game</span></button>
+        <button class="btn small" type="button" data-do="counter"><span lang="uk">Лічильник +1</span><span lang="en">Counter +1</span></button>
+        <button class="btn small" type="button" data-do="wheel"><span lang="uk">Крутити спінер</span><span lang="en">Spin the wheel</span></button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="can"><div class="wrap">
+  <h2><span lang="uk">Що вміє пульт</span><span lang="en">What the panel does</span></h2>
+  <article class="feat"><div class="txt"><h3><span lang="uk">OBS клавішами</span><span lang="en">OBS on keys</span></h3><p><span lang="uk">Десять клавіш: сцени, мікрофон, звук будь-якого джерела, кліп, маркер. На клавіші мікрофона видно, чи вас чути.</span><span lang="en">Ten keys: scenes, the mic, the sound of any source, a clip, a marker. The mic key shows whether you are heard.</span></p></div><img data-shot="keys" alt="" loading="lazy" width="1400" height="900"></article>
+  <article class="feat"><div class="txt"><h3><span lang="uk">Чат і модерація</span><span lang="en">Chat and moderation</span></h3><p><span lang="uk">Затримані повідомлення, тайм-аут, бан і картка глядача — просто в чаті. Фільтри спаму й заборонених слів працюють самі.</span><span lang="en">Held messages, timeouts, bans and a viewer card right in the chat. The spam and banned word filters work by themselves.</span></p></div><img data-shot="chat" alt="" loading="lazy" width="1400" height="900"></article>
+  <article class="feat"><div class="txt"><h3><span lang="uk">Донати Monobank</span><span lang="en">Monobank donations</span></h3><p><span lang="uk">Поповнення вашої банки стає алертом на етері й рядком у чаті. Є ціль збору й топ донатерів для OBS.</span><span lang="en">A top-up of your Monobank jar becomes an alert on stream and a line in the chat. A goal and top donors for OBS are there too.</span></p></div><img data-shot="alert" alt="" loading="lazy" width="1400" height="900"></article>
+  <article class="feat"><div class="txt"><h3><span lang="uk">Музика з чату</span><span lang="en">Music from the chat</span></h3><p><span lang="uk">Глядачі замовляють треки, а ви з планшета ставите паузу, пропускаєте й міняєте гучність. Небажаний трек можна забанити.</span><span lang="en">Viewers request tracks; you pause, skip and set the volume from the tablet. A track you don't want can be banned.</span></p></div><img data-shot="music" alt="" loading="lazy" width="1400" height="900"></article>
+  <div class="more">
+    <div><b><span lang="uk">Лотерея</span><span lang="en">Giveaway</span></b><span><span lang="uk">запис командою в чаті, переможець на етері</span><span lang="en">entry by a chat command, the winner on stream</span></span></div>
+    <div><b><span lang="uk">Спінер</span><span lang="en">Spinner</span></b><span><span lang="uk">колесо з вашими варіантами</span><span lang="en">a wheel with your own options</span></span></div>
+    <div><b><span lang="uk">Лічильники</span><span lang="en">Counters</span></b><span><span lang="uk">смерті, аварії, що завгодно; свій набір для кожної гри</span><span lang="en">deaths, crashes, anything; a set for each game</span></span></div>
+    <div><b><span lang="uk">Опитування</span><span lang="en">Polls</span></b><span><span lang="uk">і прогнози Twitch із шаблонів</span><span lang="en">and Twitch predictions from templates</span></span></div>
+    <div><b><span lang="uk">Нагороди</span><span lang="en">Rewards</span></b><span><span lang="uk">за бали каналу, з алертом на етері</span><span lang="en">for channel points, with an alert on stream</span></span></div>
+    <div><b>Soundpad</b><span><span lang="uk">ваші звуки кнопками на планшеті</span><span lang="en">your sounds as buttons on the tablet</span></span></div>
+    <div><b><span lang="uk">Черга гравців</span><span lang="en">Player queue</span></b><span><span lang="uk">хто наступний грає з вами</span><span lang="en">who plays with you next</span></span></div>
+    <div><b><span lang="uk">Анонси й цитати</span><span lang="en">Announcements, quotes</span></b><span><span lang="uk">бот пише в чат за вас</span><span lang="en">the bot posts in the chat for you</span></span></div>
+  </div>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <h2><span lang="uk">Увесь пульт за хвилину</span><span lang="en">The whole panel in a minute</span></h2>
+  <video controls preload="none" playsinline poster="media/promo.webp" src="media/promo.mp4"></video>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <h2><span lang="uk">Встановлення</span><span lang="en">Install</span></h2>
+  <ol class="steps">
+    <li><h3><span lang="uk">Завантажте zip</span><span lang="en">Download the zip</span></h3><p><span lang="uk">Правою кнопкою на файлі → «Властивості» → «Розблокувати».</span><span lang="en">Right-click the file → Properties → Unblock.</span></p></li>
+    <li><h3><span lang="uk">Розпакуйте</span><span lang="en">Unpack it</span></h3><p><span lang="uk">У будь-яку папку, крім Program Files, наприклад D:\Streamler.</span><span lang="en">Into any folder but Program Files, e.g. D:\Streamler.</span></p></li>
+    <li><h3><span lang="uk">Запустіть Streamler.exe</span><span lang="en">Start Streamler.exe</span></h3><p><span lang="uk">Програма не підписана, тож Windows може перепитати: «Докладніше» → «Усе одно запустити». Далі меню значка в треї → «Запустити сервер».</span><span lang="en">The program is not signed, so Windows may ask: More info → Run anyway. Then the tray icon's menu → Start the server.</span></p></li>
+    <li><h3><span lang="uk">Відкрийте на планшеті</span><span lang="en">Open it on the tablet</span></h3><p><span lang="uk">Адресу й PIN покаже меню в треї. Планшет і ПК мають бути в одній мережі.</span><span lang="en">The tray menu shows the address and the PIN. The tablet and the PC must be on one network.</span></p></li>
+  </ol>
+  <p class="lead"><span lang="uk">Потрібні Windows 10 або 11 (64-біт), OBS Studio і будь-який планшет із браузером. Ваші дані лишаються на вашому ПК.</span><span lang="en">You need Windows 10 or 11 (64-bit), OBS Studio and any tablet with a browser. Your data stays on your PC.</span></p>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2><span lang="uk">Готові до етеру?</span><span lang="en">Ready to go live?</span></h2>
+  <p class="lead"><span lang="uk">Питання, ідеї та новини — у Discord. Streamler безкоштовний; подякувати автору можна на Ko-fi.</span><span lang="en">Questions, ideas and news are in Discord. Streamler is free; you can thank the author on Ko-fi.</span></p>
+  <div class="acts">
+    <a class="btn main" href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><span lang="uk">Завантажити</span><span lang="en">Download</span></a>
+    <a class="btn" href="https://discord.gg/UXQdsu6BWs">Discord</a>
+    <a class="btn" href="https://ko-fi.com/streamler">Ko-fi</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Streamler</span><a href="https://www.twitch.tv/streamler_app">Twitch</a><a href="https://github.com/Grimdruul/Streamler-releases">GitHub</a><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a></div></footer>
+<script src="game.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

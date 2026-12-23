@@ -1,0 +1,283 @@
+{
+  "music": {
+    "title": "Song request",
+    "prompt": "Paste a YouTube link to the track",
+    "promptSc": "Paste a YouTube or SoundCloud link to the track",
+    "added": "@{user}, «{title}» is in the queue, place {pos} (≈{wait} before it).",
+    "playing": "@{user}, «{title}» is playing now.",
+    "bad": "@{user}, only YouTube links are accepted. Your points are back.",
+    "badSc": "@{user}, only YouTube or SoundCloud links are accepted. Your points are back.",
+    "snip": "@{user}, only a short preview of «{title}» can be played. Your points are back.",
+    "unavail": "@{user}, this video cannot be played. Your points are back.",
+    "noembed": "@{user}, the owner of «{title}» does not allow playing it outside {service}. Your points are back.",
+    "repeat": "@{user}, «{title}» was already requested this stream. Your points are back.",
+    "removed": "@{user}, «{title}» was removed from the queue. Your points are back.",
+    "now": "Now playing: {title} (requested by {user}, {count}) {link}",
+    "nowFree": "Now playing: {title} ({count}) {link}",
+    "times": "requested {n} {w}",
+    "timesForms": [
+      "time",
+      "times"
+    ],
+    "banned": "@{user}, «{title}» is blacklisted. Your points are back."
+  },
+  "poll": {
+    "start": "Poll: {title} — vote now!",
+    "end": "Poll ended: {title} — «{winner}» won ({votes} votes, {percent}%)",
+    "tie": "Poll ended: {title} — a tie: {winner} ({votes} votes each)",
+    "cancel": "Poll cancelled: {title}"
+  },
+  "pred": {
+    "start": "Prediction: {title} — place your points!",
+    "lock": "Predictions are closed: {title}",
+    "end": "Prediction result: {title} — «{winner}»",
+    "cancel": "Prediction cancelled: {title} — points returned"
+  },
+  "lot": {
+    "open": "Giveaway: write {command} to join!",
+    "minute": "One minute left to join the giveaway: {command}",
+    "closed": "Giveaway entries are closed: {count} joined.",
+    "winner": "Giveaway winner: @{winner}! Congratulations!",
+    "cancel": "The giveaway was cancelled."
+  },
+  "wheel": {
+    "msg": "The wheel says: {value}!"
+  },
+  "mono": {
+    "msg": "{name} donated {amount}: {comment}",
+    "reply": "Support the stream: {link} · {title} — {collected} of {goal}",
+    "replyNoGoal": "Support the stream: {link} · {title}",
+    "cmds": "!донат; !donate; !збір",
+    "anon": "Anonymous",
+    "test": {
+      "names": [
+        "Oleh",
+        "Maria",
+        "Taras",
+        ""
+      ],
+      "comment": "Test donation"
+    }
+  },
+  "quack": {
+    "adv": [
+      "gently",
+      "loudly",
+      "at the top of their lungs",
+      "shyly",
+      "menacingly",
+      "tenderly",
+      "passionately",
+      "sleepily",
+      "dramatically",
+      "mysteriously"
+    ],
+    "parts": [
+      "ear",
+      "nose",
+      "heel",
+      "elbow",
+      "shoulder",
+      "cheek",
+      "pinky",
+      "knee",
+      "tail"
+    ],
+    "tpl": {
+      "quack": "{user} quacks into {target}'s ear {how}",
+      "bite": "{user} bites {target} on the {part} instead of quacking!",
+      "selfBite": "{user} tried to quack and bit their own {part}!",
+      "topBy": "🦆 Top {n} quackers ({period}):",
+      "topAt": "🦆 Top {n} quacked at ({period}):",
+      "line": "{rank} {name} — {count}",
+      "none": "Nobody has quacked yet ({period})",
+      "about": "Type {quack} to quack at someone in chat, or maybe bite them! Leaderboard: {top}"
+    },
+    "periodMonth": "this month",
+    "periodAll": "all time",
+    "cmds": {
+      "quack": "!quack",
+      "top": "!top",
+      "topAll": "!topall",
+      "game": "!game",
+      "help": "!help; !list; !commands",
+      "clip": "!clip"
+    }
+  },
+  "clip": {
+    "ok": "🎬 Clip by {user}: {url}",
+    "offline": "A clip can only be made while live",
+    "failed": "Could not make a clip"
+  },
+  "help": {
+    "head": "Chat commands:",
+    "help": "this list",
+    "clip": "1-minute clip",
+    "game": "about the game",
+    "quack": "quack at someone",
+    "top": "top of the month",
+    "topAll": "top of all time"
+  },
+  "shoutout": {
+    "raid": "Thanks for the raid, {username}! Welcome, raiders!",
+    "fav": "Chat, go follow {username}!"
+  },
+  "reward": {
+    "text": "{user} redeemed «{reward}»",
+    "link": "@{user}, links are not allowed in «{reward}»: your points are back."
+  },
+  "langFilter": {
+    "msg": "@{username}, пишіть українською або англійською, будь ласка · Please write in Ukrainian or English"
+  },
+  "linkFilter": {
+    "msg": "@{username}, links are not allowed in the chat."
+  },
+  "spamFilter": {
+    "caps": "@{username}, no caps, please.",
+    "rep": "@{username}, please don't repeat the same thing in a message.",
+    "dup": "@{username}, please don't send the same message again and again.",
+    "sym": "@{username}, no walls of symbols, please.",
+    "len": "@{username}, shorter, please: long messages are deleted.",
+    "zal": "@{username}, no zalgo text, please.",
+    "emo": "@{username}, fewer emotes in one message, please."
+  },
+  "vstats": {
+    "cmds": "!стат; !stat",
+    "reply": "@{user}: {msgs}, {streams}, {time}, with us since {since}",
+    "msgs": [
+      "message",
+      "messages"
+    ],
+    "streams": [
+      "stream",
+      "streams"
+    ],
+    "timeCmds": "!watchtime",
+    "topCmds": "!topwatch",
+    "timeReply": "@{user}: {time} on streams · #{rank} of viewers",
+    "timeNone": "@{user}: no time on streams yet",
+    "topReply": "Top by time: {list}",
+    "topNone": "Top by time: nobody yet",
+    "topLine": "{n}. {user} — {time}",
+    "hm": "{h} h {m} min",
+    "h": "{h} h",
+    "m": "{m} min",
+    "help": "your time on streams"
+  },
+  "hints": {
+    "help": "{cmd} — the list of chat commands",
+    "clip": "{cmd} — a clip of the last minute of the stream (on air only)",
+    "game": "{cmd} — a short note about the quack game",
+    "quack": "{cmd} — quack at a random viewer in the chat: points for the quacker and for the one quacked at",
+    "top": "{cmd} — this month's quack top: who quacked most and who was quacked at",
+    "topAll": "{cmd} — the quack top of all time",
+    "stat": "{cmd} — your statistics: messages, streams, time on streams, with us since when",
+    "time": "{cmd} — your time on streams and your place among the viewers",
+    "topTime": "{cmd} — the top 5 viewers by time on streams",
+    "music": "{cmd} — which track is playing now",
+    "lot": "{cmd} — join the giveaway while the entries are open; you can add text: {cmd} text",
+    "mono": "{cmd} — the link to the jar, to support the stream",
+    "quote": "{cmd} — a random quote of the channel; {cmd} 12 — quote #12; {cmd} word — a quote with that word. The streamer and moderators add them",
+    "join": "{cmd} — join the player queue (you can add your nick in the game: {cmd} nick)",
+    "queue": "{cmd} — who plays now, who is next and your place; {cmd} leave — leave the queue",
+    "qnext": "{cmd} — the next players (moderators)",
+    "qadd": "{cmd} — one more player from the queue (moderators)",
+    "qremove": "{cmd} @nick — remove from the queue (moderators)",
+    "count": "{cmd} — counters: {cmd} — all of them, {cmd}1, {cmd}2… — one; the streamer and moderators change it: {cmd}1 +1, {cmd}1 -10"
+  },
+  "alerts": {
+    "start": "{streamer} is now live! Streaming {game}: {title}",
+    "follow": "Thank you for the follow, {user}! 💜",
+    "follows": "Thank you for the follows: {users} 💜",
+    "followsMore": "… and {n} more",
+    "sub": "{user}, thank you for the {tier} sub!",
+    "tier": "Tier {n}",
+    "prime": "Prime",
+    "resub": "{user} has been with us for {months}! Thank you for the support!",
+    "months": [
+      "month",
+      "months"
+    ],
+    "gift": "{user} gifts a sub to {to}! Thank you!",
+    "mass": "{user} gifts {count} to the community! Thank you!",
+    "subs": [
+      "sub",
+      "subs"
+    ],
+    "raid": "Raid from {user} ({viewers}) — thank you! Check out {user}: twitch.tv/{login}",
+    "viewers": [
+      "viewer",
+      "viewers"
+    ],
+    "bits": "{user}, thank you for {bits}!",
+    "bitsWord": [
+      "bit",
+      "bits"
+    ],
+    "badge": "{user} gets the badge for {bits}! 🎉",
+    "hype": "🚂 A Hype Train has left the station! Support it with a sub or bits!",
+    "hypeEnd": "🚂 The Hype Train ended at level {level}! Thank you to everyone who helped! {top}",
+    "hypeTop": "Top contributors: {users}.",
+    "first": "Welcome to the chat, {user}! 👋"
+  },
+  "quotes": {
+    "cmds": "!quote",
+    "add": "add",
+    "remove": "remove",
+    "line": "#{n}: \"{text}\"",
+    "none": "Quote not found",
+    "added": "Quote #{n} saved",
+    "removed": "Quote #{n} removed",
+    "noNumber": "There is no quote #{n}",
+    "addHow": "Write the text: {cmd} {add} text"
+  },
+  "queue": {
+    "join": "!join",
+    "queue": "!queue",
+    "leave": "leave",
+    "open": "open",
+    "close": "close",
+    "nextCmd": "!next",
+    "addCmd": "!add",
+    "removeCmd": "!remove",
+    "joined": "@{user}, you are #{n} in the queue",
+    "already": "@{user}, you are already in the queue, #{n}",
+    "left": "@{user}, you are no longer in the queue",
+    "notIn": "@{user}, you are not in the queue",
+    "closed": "@{user}, joining is closed",
+    "full": "@{user}, the queue is full",
+    "wait": "@{user}, you can join again in {min} min",
+    "played": "@{user}, joining again on this stream is off",
+    "badNick": "@{user}, that nick does not fit",
+    "onlyFollowers": "@{user}, the queue is for followers only",
+    "onlySubs": "@{user}, the queue is for subscribers and VIPs only",
+    "onlyVip": "@{user}, the queue is for VIPs only",
+    "playing": "Playing now: {list}",
+    "nobody": "Nobody is playing now",
+    "next": "Next: {list}",
+    "more": " and {n} more",
+    "empty": "Nobody is waiting",
+    "mine": "You are #{n}",
+    "opened": "Joining the player queue is open! Type {cmd}",
+    "closedAll": "Joining the player queue is closed",
+    "joinsGame": "{user} joins the game",
+    "removed": "{user} is no longer in the queue"
+  },
+  "counters": {
+    "cmd": "!count",
+    "general": "General",
+    "line": "{icon}{name}: {value}",
+    "reset": "reset"
+  },
+  "announce": {
+    "text": "{streamer} is live! Streaming {game}: {title}",
+    "top": "The stream has started! {url}",
+    "pre": "Stream in 30 min, get ready! {url}",
+    "watch": "Watch",
+    "game": "Game",
+    "test": "🧪 Test announcement"
+  },
+  "timed": {
+    "streamler": "Streamler — a Twitch stream panel on your tablet: chat with moderation, OBS control, overlays, rewards, Monobank donations, song requests, giveaways, a wheel, counters and more https://github.com/Grimdruul/Streamler-releases made in Ukraine 💛💙"
+  }
+}
