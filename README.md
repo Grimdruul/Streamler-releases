@@ -49,7 +49,7 @@ What we believe in:
 
 - **Everything in one place.** Chat, OBS, donations, music, rewards and overlays, all in one panel.
 - **An easy start.** Install it, sign in to Twitch, connect OBS, and you can go live.
-- **Free.** No paid features, for monetised streams too.
+- **Free and open.** No paid features, for monetised streams too, and the code is open to everyone.
 - **No extra middlemen.** Streamler runs on your PC. It needs no server of ours and no extra account.
 - **Your data is yours.** We collect no analytics and do not see how you use the program. Streamler talks only to the services
   it needs to work.
@@ -102,6 +102,12 @@ The README inside says how to add it under your stream. Entirely voluntary.
 <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-purple.png" width="320" alt="Download the Streamler panels for Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-dark.png" width="320" alt="Download the Streamler panels for Twitch"></a>
 
 Click a panel to download the kit.
+
+## Licence and source code
+
+Streamler is free software under the [GNU GPL 3 or later](https://www.gnu.org/licenses/gpl-3.0.html), without any warranty. You may study, change
+and share it on the terms of the licence; the source code is at **[Streamler-source](https://github.com/Grimdruul/Streamler-source)**. A modified
+version needs a name and a logo of its own. The licence covers the versions from 1.0.11 on.
 
 ## Contact
 
@@ -158,7 +164,7 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 
 - **Усе в одному місці.** Чат, OBS, донати, музика, нагороди й оверлеї — в одному пульті.
 - **Легкий старт.** Встановили, увійшли у Twitch, підключили OBS — і можна в етер.
-- **Безкоштовно.** Без платних функцій, зокрема для етерів із заробітком.
+- **Безкоштовно й відкрито.** Без платних функцій, зокрема для етерів із заробітком, а код може переглянути кожен.
 - **Без зайвих посередників.** Streamler працює на вашому ПК. Йому не потрібні наш сервер чи ще один акаунт.
 - **Ваші дані — ваші.** Ми не збираємо аналітику й не бачимо, як ви користуєтеся програмою. Streamler з’єднується лише із
   сервісами, які потрібні для його роботи.
@@ -211,6 +217,12 @@ Streamler безкоштовний, зокрема для монетизован
 <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a>
 
 Натисніть на плашку, щоб завантажити набір.
+
+### Ліцензія та вихідний код
+
+Streamler — вільна програма за ліцензією [GNU GPL 3 або новішою](https://www.gnu.org/licenses/gpl-3.0.html), без жодних гарантій. Її можна вивчати,
+змінювати й поширювати на умовах ліцензії; вихідний код — у **[Streamler-source](https://github.com/Grimdruul/Streamler-source)**. Зміненій версії
+потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.11.
 
 ### Зв’язок
 
