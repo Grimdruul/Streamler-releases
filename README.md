@@ -10,9 +10,9 @@
 
 <a href="https://grimdruul.github.io/Streamler-releases/?lang=en#demo"><img src="assets/demo/try-en.png" height="44" alt="Try in your browser"></a>&nbsp;&nbsp;<a href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><img src="assets/demo/get-en.png" height="44" alt="Download for Windows"></a>
 
-**Streamler** is a tablet dashboard for streaming on Twitch: the chat with moderation, OBS controls, overlays, rewards,
-Monobank donations, music requests, a giveaway, a spinner, counters and more — on a tablet next to your PC, over your home
-network. The program runs on your Windows PC; the tablet opens it in the browser.
+**Streamler** is a dashboard for streaming on Twitch with everything in one place: the chat with moderation, OBS controls,
+overlays, rewards, Monobank donations, music requests, a giveaway, a spinner, counters and more, on a tablet or a second
+monitor. The program runs on your Windows PC; the dashboard opens in the browser, on that PC or on a tablet in your home network.
 
 This repository holds **only the releases** (the program itself is developed elsewhere).
 
@@ -53,7 +53,8 @@ What we believe in:
 - **No extra middlemen.** Streamler runs on your PC. It needs no server of ours and no extra account.
 - **Your data is yours.** We collect no analytics and do not see how you use the program. Streamler talks only to the services
   it needs to work.
-- **The game and the people, not the windows.** The panel is at hand and does not take you away from your viewers.
+- **The game and the people, not the windows.** The panel is at hand, on a tablet or a second
+  monitor, and does not take you away from your viewers.
 
 ## Install
 
@@ -116,9 +117,9 @@ Click a panel to download the kit.
 
 [<img src="assets/flags/gb.svg" height="14" alt=""> English ↑](#streamler)
 
-**Streamler** — панель для етерів на Twitch на планшеті: чат із модерацією, керування OBS, оверлеї, нагороди, донати
-Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті поруч із ПК, через вашу домашню мережу.
-Програма працює на вашому ПК з Windows, планшет відкриває її в браузері.
+**Streamler** — панель для етерів на Twitch, де все в одному місці: чат із модерацією, керування OBS, оверлеї, нагороди,
+донати Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті чи другому моніторі.
+Програма працює на вашому ПК з Windows, а панель відкривається в браузері: на цьому ж ПК або на планшеті в домашній мережі.
 
 Тут лише **релізи** (сама програма розробляється окремо).
 
@@ -161,7 +162,8 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 - **Без зайвих посередників.** Streamler працює на вашому ПК. Йому не потрібні наш сервер чи ще один акаунт.
 - **Ваші дані — ваші.** Ми не збираємо аналітику й не бачимо, як ви користуєтеся програмою. Streamler з’єднується лише із
   сервісами, які потрібні для його роботи.
-- **Гра й люди, а не вікна.** Пульт лежить під рукою й не забирає вас від глядачів.
+- **Гра й люди, а не вікна.** Пульт під рукою, на планшеті чи другому моніторі, і не забирає вас
+  від глядачів.
 
 ### Встановлення
 
