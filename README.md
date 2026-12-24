@@ -27,10 +27,16 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 
 ## What it does
 
-| | |
-|---|---|
-| **OBS on keys**<br><img src="assets/demo/obs.gif" alt="OBS on keys" width="400"> | **Chat and moderation**<br><img src="assets/demo/chat.gif" alt="Chat and moderation" width="400"> |
-| **Monobank donations**<br><img src="assets/demo/donation.gif" alt="Monobank donations" width="400"> | **Music from the chat**<br><img src="assets/demo/music.gif" alt="Music from the chat" width="400"> |
+<table>
+<tr>
+<td width="50%" valign="top"><b>OBS on keys</b><br><img src="assets/demo/obs.gif" alt="OBS on keys" width="100%"></td>
+<td width="50%" valign="top"><b>Chat and moderation</b><br><img src="assets/demo/chat.gif" alt="Chat and moderation" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Monobank donations</b><br><img src="assets/demo/donation.gif" alt="Monobank donations" width="100%"></td>
+<td width="50%" valign="top"><b>Music from the chat</b><br><img src="assets/demo/music.gif" alt="Music from the chat" width="100%"></td>
+</tr>
+</table>
 
 ## Install
 
@@ -112,10 +118,16 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 
 ### Що вміє
 
-| | |
-|---|---|
-| **OBS клавішами**<br><img src="assets/demo/obs.gif" alt="OBS клавішами" width="400"> | **Чат і модерація**<br><img src="assets/demo/chat.gif" alt="Чат і модерація" width="400"> |
-| **Донати Monobank**<br><img src="assets/demo/donation.gif" alt="Донати Monobank" width="400"> | **Музика з чату**<br><img src="assets/demo/music.gif" alt="Музика з чату" width="400"> |
+<table>
+<tr>
+<td width="50%" valign="top"><b>OBS клавішами</b><br><img src="assets/demo/obs.gif" alt="OBS клавішами" width="100%"></td>
+<td width="50%" valign="top"><b>Чат і модерація</b><br><img src="assets/demo/chat.gif" alt="Чат і модерація" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Донати Monobank</b><br><img src="assets/demo/donation.gif" alt="Донати Monobank" width="100%"></td>
+<td width="50%" valign="top"><b>Музика з чату</b><br><img src="assets/demo/music.gif" alt="Музика з чату" width="100%"></td>
+</tr>
+</table>
 
 ### Встановлення
 
