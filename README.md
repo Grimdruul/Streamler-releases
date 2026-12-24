@@ -72,8 +72,11 @@ Needs Windows 10 or 11 (64-bit) and .NET Framework 4.8 (part of Windows). Node.j
 Your data (settings, sign-ins, sounds, statistics, paired tablets) is in `data\` next to `Streamler.exe`; an update never
 touches it. Once a day the tray checks for a new version by itself; then its menu says **● Update to …** (a dot on the
 icon too). The click shows what is new; **Update** downloads the files while the server works, then asks: stop the server and
-update (about a minute), or at the next start. On air the server is never stopped. A backup of the program and of the data is
-made first (tray → **Settings** → **Go back to the previous version** brings it back).
+update (about a minute), or at the next start. On air the server is never stopped. A backup of your data is made
+first (`data\backups\`).
+
+**Going back to an older version** (1.0.11 and later): download its zip from [Releases](https://github.com/Grimdruul/Streamler-releases/releases), exit
+Streamler, delete everything in its folder except `data\` and unpack the zip there.
 
 Up to version 1.0.7 the menu item is **Check for updates**.
 
@@ -188,7 +191,10 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 оновлення їх ніколи не чіпає. Раз на день трей сам перевіряє нову версію; тоді в його меню з’являється **● Оновити до …**
 (і крапка на значку). Натисніть, щоб побачити, що нового; **Оновити** завантажує файли, поки сервер працює, а потім питає:
 зупинити сервер і оновити (приблизно хвилина) чи при наступному запуску. На етері сервер не зупиняється. Перед цим робиться
-резервна копія програми й даних (трей → **Налаштування** → **Повернути попередню версію** поверне її).
+резервна копія ваших даних (`data\backups\`).
+
+**Повернутися на старішу версію** (від 1.0.11): завантажте її архів зі сторінки [Releases](https://github.com/Grimdruul/Streamler-releases/releases), закрийте
+Streamler, видаліть із його папки все, крім `data\`, і розпакуйте туди архів.
 
 До версії 1.0.7 включно пункт меню зветься **Перевірити оновлення**.
 
