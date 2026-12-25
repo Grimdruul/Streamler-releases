@@ -75,7 +75,7 @@ icon too). The click shows what is new; **Update** downloads the files while the
 update (about a minute), or at the next start. On air the server is never stopped. A backup of your data is made
 first (`data\backups\`).
 
-**Going back to an older version** (1.0.11 and later): download its zip from [Releases](https://github.com/Grimdruul/Streamler-releases/releases), exit
+**Going back to an older version** (1.0.12 and later): download its zip from [Releases](https://github.com/Grimdruul/Streamler-releases/releases), exit
 Streamler, delete everything in its folder except `data\` and unpack the zip there.
 
 Up to version 1.0.7 the menu item is **Check for updates**.
@@ -111,7 +111,7 @@ Click a panel to download the kit.
 Streamler is free software under the [GNU GPL 3 or later](https://www.gnu.org/licenses/gpl-3.0.html), without any warranty. You may study, change
 and share it on the terms of the licence; the source code of each
 version is the file **`Streamler-sources-<version>.zip`** next to it in **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (GitHub's own «Source code» files there hold only
-this page and the site). The idea, decisions and testing are Grimdruul's, the code was written with Claude (Anthropic). A modified version needs a name and a logo of its own. The licence covers the versions from 1.0.11 on.
+this page and the site). The idea, decisions and testing are Grimdruul's, the code was written with Claude (Anthropic). A modified version needs a name and a logo of its own. The licence covers the versions from 1.0.12 on.
 
 ## Contact
 
@@ -194,7 +194,7 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 зупинити сервер і оновити (приблизно хвилина) чи при наступному запуску. На етері сервер не зупиняється. Перед цим робиться
 резервна копія ваших даних (`data\backups\`).
 
-**Повернутися на старішу версію** (від 1.0.11): завантажте її архів зі сторінки [Releases](https://github.com/Grimdruul/Streamler-releases/releases), закрийте
+**Повернутися на старішу версію** (від 1.0.12): завантажте її архів зі сторінки [Releases](https://github.com/Grimdruul/Streamler-releases/releases), закрийте
 Streamler, видаліть із його папки все, крім `data\`, і розпакуйте туди архів.
 
 До версії 1.0.7 включно пункт меню зветься **Перевірити оновлення**.
@@ -230,7 +230,7 @@ Streamler безкоштовний, зокрема для монетизован
 Streamler — вільна програма за ліцензією [GNU GPL 3 або новішою](https://www.gnu.org/licenses/gpl-3.0.html), без жодних гарантій. Її можна вивчати,
 змінювати й поширювати на умовах ліцензії; вихідний код кожної версії — файл
 **`Streamler-sources-<версія>.zip`** поруч із нею в **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (файли «Source code», які GitHub додає сам, містять лише цю
-сторінку й сайт). Задум, рішення й перевірка — Grimdruul, код написано з Claude (Anthropic). Зміненій версії потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.11.
+сторінку й сайт). Задум, рішення й перевірка — Grimdruul, код написано з Claude (Anthropic). Зміненій версії потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.12.
 
 ### Зв’язок
 
