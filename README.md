@@ -109,8 +109,9 @@ Click a panel to download the kit.
 ## Licence and source code
 
 Streamler is free software under the [GNU GPL 3 or later](https://www.gnu.org/licenses/gpl-3.0.html), without any warranty. You may study, change
-and share it on the terms of the licence; the source code is at **[Streamler-source](https://github.com/Grimdruul/Streamler-source)**. A modified
-version needs a name and a logo of its own. The licence covers the versions from 1.0.11 on.
+and share it on the terms of the licence; the source code of each
+version is the file **`Streamler-sources-<version>.zip`** next to it in **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (GitHub's own «Source code» files there hold only
+this page and the site). The idea, decisions and testing are Grimdruul's, the code was written with Claude (Anthropic). A modified version needs a name and a logo of its own. The licence covers the versions from 1.0.11 on.
 
 ## Contact
 
@@ -227,8 +228,9 @@ Streamler безкоштовний, зокрема для монетизован
 ### Ліцензія та вихідний код
 
 Streamler — вільна програма за ліцензією [GNU GPL 3 або новішою](https://www.gnu.org/licenses/gpl-3.0.html), без жодних гарантій. Її можна вивчати,
-змінювати й поширювати на умовах ліцензії; вихідний код — у **[Streamler-source](https://github.com/Grimdruul/Streamler-source)**. Зміненій версії
-потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.11.
+змінювати й поширювати на умовах ліцензії; вихідний код кожної версії — файл
+**`Streamler-sources-<версія>.zip`** поруч із нею в **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (файли «Source code», які GitHub додає сам, містять лише цю
+сторінку й сайт). Задум, рішення й перевірка — Grimdruul, код написано з Claude (Anthropic). Зміненій версії потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.11.
 
 ### Зв’язок
 
