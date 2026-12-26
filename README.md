@@ -83,6 +83,7 @@ first (`data\backups\`).
 | `Streamler-<version>.zip` | everything: **download this one** |
 | `app-<version>.zip` | everything but Node.js: what the tray downloads for an update |
 | `node-<version>.zip` | Node.js alone: downloaded only when its version changes |
+| `Streamler-sources-<version>.zip` | the source code of this version (GNU GPL 3): not needed to use the program |
 | `latest.json`, `latest.json.sig` | what the tray reads: the version, the parts with their SHA-256, what is new; signed (the tray refuses anything unsigned) |
 
 ## Support Streamler
@@ -198,6 +199,7 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 | `Streamler-<версія>.zip` | усе разом: **завантажуйте цей** |
 | `app-<версія>.zip` | усе, крім Node.js: це трей завантажує для оновлення |
 | `node-<версія>.zip` | лише Node.js: завантажується, тільки коли змінилася його версія |
+| `Streamler-sources-<версія>.zip` | вихідний код цієї версії (GNU GPL 3): для користування програмою не потрібен |
 | `latest.json`, `latest.json.sig` | те, що читає трей: версія, частини з SHA-256, що нового; з підписом (непідписане трей не приймає) |
 
 ### Підтримати Streamler
