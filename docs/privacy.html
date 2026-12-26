@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk" data-l="uk">
+<head>
+<meta charset="utf-8">
+<title>Streamler — про дані / your data</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Які дані зберігає Streamler, де і як довго, і як їх видалити. What Streamler keeps, where, for how long, and how to delete it.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./"><img src="icon.svg" alt="">Streamler</a>
+  <div class="langs" role="group" aria-label="Мова / Language"><button type="button" data-lang="uk" aria-pressed="true">UK</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  <a class="btn get small" href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><span lang="uk">Завантажити</span><span lang="en">Download</span></a>
+</div></header>
+
+<main class="text"><div class="wrap">
+<div lang="uk">
+<h1>Про дані</h1>
+<p class="ver">Версія тексту: 3 (2026-12-24)</p>
+<p>Коротко: усе лишається на вашому ПК. Автор Streamler не отримує жодних ваших даних.</p>
+<h2>1. Де зберігається</h2>
+<p>Усе, що Streamler зберігає, лежить у папці data поруч із програмою на вашому ПК: налаштування, ключі доступу до сервісів, які ви підключили (Twitch, OBS, Monobank, Telegram, Discord), історія чату (від 1 до 30 днів, як ви задали), статистика глядачів і етерів, історія донатів, ваші файли (картинки, звуки, відео, шрифти), журнали роботи й резервні копії. Ключі доступу зберігаються окремо від налаштувань і не показуються в інтерфейсі.</p>
+<h2>2. З ким Streamler з'єднується</h2>
+<p>Тільки з сервісами, які ви самі підключили або ввімкнули:</p>
+<ul>
+<li>Twitch — вхід, чат, події каналу, статистика (api.twitch.tv, id.twitch.tv та їхні сервери);</li>
+<li>OBS Studio — на вашому ПК;</li>
+<li>Monobank — ваша банка (api.monobank.ua);</li>
+<li>YouTube і SoundCloud — програвання замовленої музики. Вікно плеєра — браузерний двигун (Microsoft WebView2, Edge або Google Chrome, як ви виберете), на нього діють і правила його виробника;</li>
+<li>Telegram і Discord — анонси етерів, якщо ви їх увімкнули;</li>
+<li>GitHub — перевірка оновлень у треї (сторінка <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); передається лише звичайний запит на завантаження файлу.</li>
+</ul>
+<p>Що ці сервіси роблять з даними, описують їхні власні правила конфіденційності.</p>
+<h2>3. Чого Streamler не робить</h2>
+<p>Не надсилає аналітику, статистику використання, звіти про помилки чи будь-які ваші дані авторові або третім особам. Не показує рекламу.</p>
+<h2>4. Глядачі</h2>
+<p>Streamler бачить те, що Twitch показує вам як стримеру: повідомлення чату, ніки, події каналу. Ці дані використовуються лише для роботи функцій (модерація, статистика, оверлеї) і зберігаються тільки на вашому ПК.</p>
+<h2>5. Планшет</h2>
+<p>Панель на планшеті працює лише з вашим ПК у домашній мережі. Виняток — картинки чату (смайли, гіфки, фото профілю): Twitch дає на них посилання, і планшет завантажує їх напряму з цих адрес. Передається лише звичайний запит на картинку.</p>
+<h2>6. Як видалити</h2>
+<p>Вийти з Twitch і відключити інші сервіси можна в «Налаштування → Підключення». Щоб видалити все, закрийте Streamler і видаліть папку data (або всю папку програми). Доступ Streamler до Twitch можна також скасувати на twitch.tv: Налаштування → Підключення.</p>
+<h2>7. Питання</h2>
+<p><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a>.</p>
+</div>
+<div lang="en">
+<h1>About your data</h1>
+<p class="ver">Text version: 3 (2026-12-24)</p>
+<p>In short: everything stays on your PC. The author of Streamler receives none of your data.</p>
+<h2>1. Where it is kept</h2>
+<p>Everything Streamler keeps is in the folder data next to the program on your PC: the settings, the access keys of the services you connected (Twitch, OBS, Monobank, Telegram, Discord), the chat history (1 to 30 days, as you set it), the viewer and stream statistics, the donation history, your files (pictures, sounds, videos, fonts), the logs and the backups. The access keys are kept apart from the settings and never shown in the interface.</p>
+<h2>2. Whom Streamler talks to</h2>
+<p>Only the services you connected or switched on yourself:</p>
+<ul>
+<li>Twitch — sign-in, chat, channel events, statistics (api.twitch.tv, id.twitch.tv and their servers);</li>
+<li>OBS Studio — on your PC;</li>
+<li>Monobank — your jar (api.monobank.ua);</li>
+<li>YouTube and SoundCloud — playing the requested music. The player's window is a browser engine (Microsoft WebView2, Edge or Google Chrome, as you choose): its maker's own rules apply to it too;</li>
+<li>Telegram and Discord — stream announcements, if you switched them on;</li>
+<li>GitHub — the tray's update check (the page <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); only an ordinary file download request is sent.</li>
+</ul>
+<p>What these services do with data is described in their own privacy policies.</p>
+<h2>3. What Streamler does not do</h2>
+<p>It sends no analytics, usage statistics, error reports or any of your data to the author or to third parties. It shows no ads.</p>
+<h2>4. Viewers</h2>
+<p>Streamler sees what Twitch shows you as the streamer: chat messages, names, channel events. This data is used only for the features (moderation, statistics, overlays) and kept only on your PC.</p>
+<h2>5. The tablet</h2>
+<p>The dashboard on the tablet works only with your PC on your home network. The exception is the chat's pictures (emotes, GIFs, profile photos): Twitch gives links to them, and the tablet downloads them straight from those addresses. Only an ordinary picture request is sent.</p>
+<h2>6. How to delete it</h2>
+<p>Log out of Twitch and disconnect the other services in Settings → Connections. To delete everything, close Streamler and delete the folder data (or the whole program folder). You can also revoke Streamler's access to Twitch on twitch.tv: Settings → Connections.</p>
+<h2>7. Questions</h2>
+<p><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a>.</p>
+</div>
+</div></main>
+
+<footer><div class="wrap"><span>Streamler</span><a href="https://www.twitch.tv/streamler_app">Twitch</a><a href="https://github.com/Grimdruul/Streamler-releases">GitHub</a><a href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><span lang="uk">Код</span><span lang="en">Source code</span></a><a href="privacy.html"><span lang="uk">Про дані</span><span lang="en">Your data</span></a><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a><p><span lang="uk">Сайт рахує відвідування за країнами (Cloudflare Web Analytics), без cookies. Сама програма нічого не збирає.</span><span lang="en">This site counts visits by country (Cloudflare Web Analytics), without cookies. The program itself collects nothing.</span></p></div></footer>
+<script src="lang.js"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "709bd83ec414449cb70a2014df9a1a59"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
