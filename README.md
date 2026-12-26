@@ -49,7 +49,7 @@ What we believe in:
 
 - **Everything in one place.** Chat, OBS, donations, music, rewards and overlays, all in one panel.
 - **An easy start.** Install it, sign in to Twitch, connect OBS, and you can go live.
-- **Free.** No paid features, for monetised streams too.
+- **Free and open.** No paid features, for monetised streams too, and the code is open to everyone.
 - **No extra middlemen.** Streamler runs on your PC. It needs no server of ours and no extra account.
 - **Your data is yours.** We collect no analytics and do not see how you use the program. Streamler talks only to the services
   it needs to work.
@@ -72,8 +72,11 @@ Needs Windows 10 or 11 (64-bit) and .NET Framework 4.8 (part of Windows). Node.j
 Your data (settings, sign-ins, sounds, statistics, paired tablets) is in `data\` next to `Streamler.exe`; an update never
 touches it. Once a day the tray checks for a new version by itself; then its menu says **● Update to …** (a dot on the
 icon too). The click shows what is new; **Update** downloads the files while the server works, then asks: stop the server and
-update (about a minute), or at the next start. On air the server is never stopped. A backup of the program and of the data is
-made first (tray → **Settings** → **Go back to the previous version** brings it back).
+update (about a minute), or at the next start. On air the server is never stopped. A backup of your data is made
+first (`data\backups\`).
+
+**Going back to an older version** (1.0.12 and later): download its zip from [Releases](https://github.com/Grimdruul/Streamler-releases/releases), exit
+Streamler, delete everything in its folder except `data\` and unpack the zip there.
 
 Up to version 1.0.7 the menu item is **Check for updates**.
 
@@ -102,6 +105,13 @@ The README inside says how to add it under your stream. Entirely voluntary.
 <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-purple.png" width="320" alt="Download the Streamler panels for Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-en-dark.png" width="320" alt="Download the Streamler panels for Twitch"></a>
 
 Click a panel to download the kit.
+
+## Licence and source code
+
+Streamler is free software under the [GNU GPL 3 or later](https://www.gnu.org/licenses/gpl-3.0.html), without any warranty. You may study, change
+and share it on the terms of the licence; the source code of each
+version is the file **`Streamler-sources-<version>.zip`** next to it in **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (GitHub's own «Source code» files there hold only
+this page and the site). The idea, decisions and testing are Grimdruul's, the code was written with Claude (Anthropic). A modified version needs a name and a logo of its own. The licence covers the versions from 1.0.12 on.
 
 ## Contact
 
@@ -158,7 +168,7 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 
 - **Усе в одному місці.** Чат, OBS, донати, музика, нагороди й оверлеї — в одному пульті.
 - **Легкий старт.** Встановили, увійшли у Twitch, підключили OBS — і можна в етер.
-- **Безкоштовно.** Без платних функцій, зокрема для етерів із заробітком.
+- **Безкоштовно й відкрито.** Без платних функцій, зокрема для етерів із заробітком, а код може переглянути кожен.
 - **Без зайвих посередників.** Streamler працює на вашому ПК. Йому не потрібні наш сервер чи ще один акаунт.
 - **Ваші дані — ваші.** Ми не збираємо аналітику й не бачимо, як ви користуєтеся програмою. Streamler з’єднується лише із
   сервісами, які потрібні для його роботи.
@@ -182,7 +192,10 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 оновлення їх ніколи не чіпає. Раз на день трей сам перевіряє нову версію; тоді в його меню з’являється **● Оновити до …**
 (і крапка на значку). Натисніть, щоб побачити, що нового; **Оновити** завантажує файли, поки сервер працює, а потім питає:
 зупинити сервер і оновити (приблизно хвилина) чи при наступному запуску. На етері сервер не зупиняється. Перед цим робиться
-резервна копія програми й даних (трей → **Налаштування** → **Повернути попередню версію** поверне її).
+резервна копія ваших даних (`data\backups\`).
+
+**Повернутися на старішу версію** (від 1.0.12): завантажте її архів зі сторінки [Releases](https://github.com/Grimdruul/Streamler-releases/releases), закрийте
+Streamler, видаліть із його папки все, крім `data\`, і розпакуйте туди архів.
 
 До версії 1.0.7 включно пункт меню зветься **Перевірити оновлення**.
 
@@ -211,6 +224,13 @@ Streamler безкоштовний, зокрема для монетизован
 <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a>
 
 Натисніть на плашку, щоб завантажити набір.
+
+### Ліцензія та вихідний код
+
+Streamler — вільна програма за ліцензією [GNU GPL 3 або новішою](https://www.gnu.org/licenses/gpl-3.0.html), без жодних гарантій. Її можна вивчати,
+змінювати й поширювати на умовах ліцензії; вихідний код кожної версії — файл
+**`Streamler-sources-<версія>.zip`** поруч із нею в **[Releases](https://github.com/Grimdruul/Streamler-releases/releases)** (файли «Source code», які GitHub додає сам, містять лише цю
+сторінку й сайт). Задум, рішення й перевірка — Grimdruul, код написано з Claude (Anthropic). Зміненій версії потрібні власна назва й логотип. Ліцензія діє для версій від 1.0.12.
 
 ### Зв’язок
 
