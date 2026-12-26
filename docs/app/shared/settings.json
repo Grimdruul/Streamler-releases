@@ -56,7 +56,7 @@
   "muScLook": {"default":"widget","choices":["widget","card"]},
   "muOffline": {"default":false},
   "muBrowser": {"default":false},
-  "muBrApp": {"default":"auto","choices":["auto","chrome","edge"]},
+  "muBrApp": {"default":"auto","choices":["auto","webview","chrome","edge"]},
   "muBrSize": {"default":"1280x720","choices":["1280x720","1920x1080","854x480","custom"]},
   "muBrW": {"default":1280,"min":320,"max":3840},
   "muBrH": {"default":720,"min":180,"max":2160},
