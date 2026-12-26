@@ -75,11 +75,6 @@ icon too). The click shows what is new; **Update** downloads the files while the
 update (about a minute), or at the next start. On air the server is never stopped. A backup of your data is made
 first (`data\backups\`).
 
-**Going back to an older version** (1.0.12 and later): download its zip from [Releases](https://github.com/Grimdruul/Streamler-releases/releases), exit
-Streamler, delete everything in its folder except `data\` and unpack the zip there.
-
-Up to version 1.0.7 the menu item is **Check for updates**.
-
 ## The files of a release
 
 | File | What it is |
@@ -193,11 +188,6 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
 (і крапка на значку). Натисніть, щоб побачити, що нового; **Оновити** завантажує файли, поки сервер працює, а потім питає:
 зупинити сервер і оновити (приблизно хвилина) чи при наступному запуску. На етері сервер не зупиняється. Перед цим робиться
 резервна копія ваших даних (`data\backups\`).
-
-**Повернутися на старішу версію** (від 1.0.12): завантажте її архів зі сторінки [Releases](https://github.com/Grimdruul/Streamler-releases/releases), закрийте
-Streamler, видаліть із його папки все, крім `data\`, і розпакуйте туди архів.
-
-До версії 1.0.7 включно пункт меню зветься **Перевірити оновлення**.
 
 ### Файли релізу
 
