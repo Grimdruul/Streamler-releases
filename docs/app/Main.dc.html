@@ -1006,14 +1006,6 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
                 {{m.banLabel}}
               </button>
               </sc-if>
-              
-<sc-if value="{{m.vd.show}}" hint-placeholder-val="{{ true }}">
-  <sc-if value="{{m.vd.asking}}" hint-placeholder-val="{{ false }}"><div class="ui-confirm vd-ask" role="group" aria-label="{{m.vd.q}}" style="padding: 4px 10px"><button class="ui-btn danger" onClick="{{m.vd.yes}}">{{t.uiDelete}}</button><button class="ui-btn" onClick="{{m.vd.no}}">{{t.cancel}}</button></div></sc-if>
-  <sc-if value="{{m.vd.idle}}" hint-placeholder-val="{{ true }}">
-    <button class="menu-item ui-menu-row vd-erase" role="menuitem" title="{{t.vdEraseTip}}" onClick="{{m.vd.askErase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>{{t.vdErase}}</button>
-    <button class="menu-item ui-menu-row vd-skip" role="menuitem" title="{{t.vdSkipTip}}" onClick="{{m.vd.skip}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4 9.5 7a13 13 0 0 1-2.2 3.6M6.5 6.6A12.6 12.6 0 0 0 2.5 12c1 3 4.5 7 9.5 7a9.7 9.7 0 0 0 4-.9"></path></svg>{{m.vd.skipLabel}}</button>
-  </sc-if>
-</sc-if>
               </sc-if>
             </div>
           </sc-if>
@@ -1247,14 +1239,6 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
                         {{t.ban}}
                       </button>
                     </sc-if>
-                    
-<sc-if value="{{h.vd.show}}" hint-placeholder-val="{{ true }}">
-  <sc-if value="{{h.vd.asking}}" hint-placeholder-val="{{ false }}"><div class="ui-confirm vd-ask" role="group" aria-label="{{h.vd.q}}" style="padding: 4px 10px"><button class="ui-btn danger" onClick="{{h.vd.yes}}">{{t.uiDelete}}</button><button class="ui-btn" onClick="{{h.vd.no}}">{{t.cancel}}</button></div></sc-if>
-  <sc-if value="{{h.vd.idle}}" hint-placeholder-val="{{ true }}">
-    <button class="menu-item ui-menu-row vd-erase" role="menuitem" title="{{t.vdEraseTip}}" onClick="{{h.vd.askErase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>{{t.vdErase}}</button>
-    <button class="menu-item ui-menu-row vd-skip" role="menuitem" title="{{t.vdSkipTip}}" onClick="{{h.vd.skip}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4 9.5 7a13 13 0 0 1-2.2 3.6M6.5 6.6A12.6 12.6 0 0 0 2.5 12c1 3 4.5 7 9.5 7a9.7 9.7 0 0 0 4-.9"></path></svg>{{h.vd.skipLabel}}</button>
-  </sc-if>
-</sc-if>
                   </sc-if>
                   <sc-if value="{{h.menuBanAsk}}" hint-placeholder-val="{{ false }}">
                     <div style="padding: 8px 10px 6px; display: flex; flex-direction: column; gap: 10px">
@@ -1349,14 +1333,6 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
                       {{t.ban}}
                     </button>
                   </sc-if>
-                  
-<sc-if value="{{r.vd.show}}" hint-placeholder-val="{{ true }}">
-  <sc-if value="{{r.vd.asking}}" hint-placeholder-val="{{ false }}"><div class="ui-confirm vd-ask" role="group" aria-label="{{r.vd.q}}" style="padding: 4px 10px"><button class="ui-btn danger" onClick="{{r.vd.yes}}">{{t.uiDelete}}</button><button class="ui-btn" onClick="{{r.vd.no}}">{{t.cancel}}</button></div></sc-if>
-  <sc-if value="{{r.vd.idle}}" hint-placeholder-val="{{ true }}">
-    <button class="menu-item ui-menu-row vd-erase" role="menuitem" title="{{t.vdEraseTip}}" onClick="{{r.vd.askErase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>{{t.vdErase}}</button>
-    <button class="menu-item ui-menu-row vd-skip" role="menuitem" title="{{t.vdSkipTip}}" onClick="{{r.vd.skip}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4 9.5 7a13 13 0 0 1-2.2 3.6M6.5 6.6A12.6 12.6 0 0 0 2.5 12c1 3 4.5 7 9.5 7a9.7 9.7 0 0 0 4-.9"></path></svg>{{r.vd.skipLabel}}</button>
-  </sc-if>
-</sc-if>
                 </sc-if>
                 <sc-if value="{{r.menuBanAsk}}" hint-placeholder-val="{{ false }}">
                   <div style="padding: 8px 10px 6px; display: flex; flex-direction: column; gap: 10px">
@@ -1438,14 +1414,6 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
                       <button class="menu-item ui-menu-row to" role="menuitem" onClick="{{r.toggleTimeout}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2 2M9 2h6"></path></svg>{{r.timeoutLabel}}</button>
                       <button class="menu-item ui-menu-row ban" role="menuitem" onClick="{{r.toggleBan}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M5.6 5.6l12.8 12.8"></path></svg>{{r.banLabel}}</button>
                     </sc-if>
-                    
-<sc-if value="{{r.vd.show}}" hint-placeholder-val="{{ true }}">
-  <sc-if value="{{r.vd.asking}}" hint-placeholder-val="{{ false }}"><div class="ui-confirm vd-ask" role="group" aria-label="{{r.vd.q}}" style="padding: 4px 10px"><button class="ui-btn danger" onClick="{{r.vd.yes}}">{{t.uiDelete}}</button><button class="ui-btn" onClick="{{r.vd.no}}">{{t.cancel}}</button></div></sc-if>
-  <sc-if value="{{r.vd.idle}}" hint-placeholder-val="{{ true }}">
-    <button class="menu-item ui-menu-row vd-erase" role="menuitem" title="{{t.vdEraseTip}}" onClick="{{r.vd.askErase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>{{t.vdErase}}</button>
-    <button class="menu-item ui-menu-row vd-skip" role="menuitem" title="{{t.vdSkipTip}}" onClick="{{r.vd.skip}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4 9.5 7a13 13 0 0 1-2.2 3.6M6.5 6.6A12.6 12.6 0 0 0 2.5 12c1 3 4.5 7 9.5 7a9.7 9.7 0 0 0 4-.9"></path></svg>{{r.vd.skipLabel}}</button>
-  </sc-if>
-</sc-if>
                   </sc-if>
                 </div>
               </sc-if>
@@ -3848,14 +3816,26 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
               <div role="tablist" aria-label="{{t.vsTopHead}}" style="display: flex; flex-wrap: wrap; gap: 6px">
                 <sc-for list="{{vs.sorts}}" as="so" hint-placeholder-count="3"><button role="tab" aria-selected="{{so.sel}}" onClick="{{so.pick}}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--border2); background: {{so.bg}}; color: {{so.fg}}; font: 600 calc(14px * var(--rs)) Inter, sans-serif; cursor: pointer">{{so.label}}</button></sc-for>
               </div>
-              <sc-if value="{{vs.empty}}" hint-placeholder-val="{{ false }}"><span style="color: var(--muted); font-size: calc(14px * var(--rs))">{{t.vsEmpty}}</span></sc-if>
+              <input class="ui-field vs-search" type="search" maxlength="40" value="{{vs.q}}" onInput="{{vs.onQ}}" placeholder="{{t.vwSearchPh}}" aria-label="{{t.vwSearchPh}}" autocomplete="off">
+              <sc-if value="{{vs.empty}}" hint-placeholder-val="{{ false }}"><span style="color: var(--muted); font-size: calc(14px * var(--rs))">{{vs.emptyText}}</span></sc-if>
               <sc-if value="{{vs.hasRows}}" hint-placeholder-val="{{ true }}">
                 <div class="vs-table" style="display: flex; flex-direction: column; font-size: calc(14px * var(--rs))">
                   <div style="display: grid; grid-template-columns: 2.4em minmax(0, 1fr) 8em 4.5em 7.5em; gap: 8px; padding: 6px 4px; color: var(--faint); font-size: calc(12px * var(--rs)); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; border-bottom: 1px solid var(--border)"><span>#</span><span>{{t.vsColName}}</span><span style="text-align: right">{{t.vsSortMsgs}}</span><span style="text-align: right">{{t.vsSortStreams}}</span><span style="text-align: right">{{t.vsSortWatch}}</span></div>
                   <sc-for list="{{vs.rows}}" as="vr" key="id" hint-placeholder-count="5">
                     <div class="vs-row" style="display: grid; grid-template-columns: 2.4em minmax(0, 1fr) 8em 4.5em 7.5em; gap: 8px; align-items: baseline; padding: 8px 4px; border-bottom: 1px solid var(--row); font-variant-numeric: tabular-nums">
                       <span style="color: var(--muted); font-weight: 700">{{vr.rank}}</span>
-                      <span style="min-width: 0; display: flex; flex-direction: column"><button class="vs-name" onClick="{{vr.open}}" aria-label="{{t.vsOpenHist}}: {{vr.name}}"><span class="vs-name-t" style="color: {{vr.color}}">{{vr.name}}</span><span class="vs-streak">{{vr.streak}}</span></button></span>
+                      <span style="min-width: 0; display: flex; flex-direction: column; position: relative"><button class="vs-name" onClick="{{vr.menu.toggle}}" aria-haspopup="menu" aria-expanded="{{vr.menu.open}}" aria-label="{{vr.name}}"><span class="vs-name-t" style="color: {{vr.color}}">{{vr.name}}</span><span class="vs-streak">{{vr.streak}}</span></button>
+                        <sc-if value="{{vr.menu.open}}" hint-placeholder-val="{{ false }}">
+                          <div class="ui-menu vs-menu" role="menu" aria-label="{{vr.name}}" data-menu="stats" data-up="44px" style="left: 0; top: 34px; max-height: {{vr.menu.maxH}}; transform: translateY({{vr.menu.shift}})">
+                            <div style="padding: 8px 10px 10px; border-bottom: 1px solid var(--border); margin-bottom: 4px; font-size: 16px; font-weight: 700; overflow-wrap: anywhere; color: {{vr.color}}">{{vr.name}}</div>
+                            <button class="menu-item ui-menu-row" role="menuitem" onClick="{{vr.menu.history}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l3 2"></path></svg>{{t.history}}</button>
+                            <sc-if value="{{vr.menu.asking}}" hint-placeholder-val="{{ false }}"><div class="ui-confirm vd-ask" role="group" aria-label="{{vr.menu.q}}" style="padding: 4px 10px"><button class="ui-btn danger" onClick="{{vr.menu.yes}}">{{t.uiDelete}}</button><button class="ui-btn" onClick="{{vr.menu.no}}">{{t.cancel}}</button></div></sc-if>
+                            <sc-if value="{{vr.menu.idle}}" hint-placeholder-val="{{ true }}">
+                              <button class="menu-item ui-menu-row vd-erase" role="menuitem" title="{{t.vdEraseTip}}" onClick="{{vr.menu.erase}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>{{t.vdErase}}</button>
+                              <button class="menu-item ui-menu-row vd-skip" role="menuitem" title="{{t.vdSkipTip}}" onClick="{{vr.menu.skip}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4 9.5 7a13 13 0 0 1-2.2 3.6M6.5 6.6A12.6 12.6 0 0 0 2.5 12c1 3 4.5 7 9.5 7a9.7 9.7 0 0 0 4-.9"></path></svg>{{t.vdSkip}}</button>
+                            </sc-if>
+                          </div>
+                        </sc-if></span>
                       <span style="text-align: right">{{vr.msgs}}</span>
                       <span style="text-align: right">{{vr.streams}}</span>
                       <span style="text-align: right; color: var(--muted)">{{vr.watch}}</span>
@@ -3864,6 +3844,10 @@ input[type=text]:focus-visible,input[type=number]:focus-visible,input[type=searc
                 </div>
               </sc-if>
               <sc-if value="{{vs.pagerShow}}" hint-placeholder-val="{{ false }}"><div style="display: flex; align-items: center; justify-content: center; gap: 12px"><button onClick="{{vs.prev}}" disabled="{{vs.prevOff}}" aria-label="‹" class="ui-btn" style="min-width: 44px">‹</button><span style="font-variant-numeric: tabular-nums">{{vs.pageText}}</span><button onClick="{{vs.next}}" disabled="{{vs.nextOff}}" aria-label="›" class="ui-btn" style="min-width: 44px">›</button></div></sc-if>
+              <sc-if value="{{vs.skipShow}}" hint-placeholder-val="{{ false }}"><div class="vd-skipped" style="display: flex; flex-direction: column">
+                <div class="fold-head"><button class="fold-title" onClick="{{vs.skipToggle}}" aria-expanded="{{vs.skipAria}}"><svg class="fold-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg><span>{{vs.skipHead}}</span></button></div>
+                <sc-if value="{{vs.skipOpen}}" hint-placeholder-val="{{ false }}"><sc-for list="{{vs.skipped}}" as="k" key="id" hint-placeholder-count="2"><div class="ui-row" style="padding: 4px; border-bottom: 1px solid var(--row)"><span style="flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: calc(14px * var(--rs)); font-weight: 600">{{k.name}}</span><button class="ui-btn" onClick="{{k.keep}}">{{t.vdKeep}}</button></div></sc-for></sc-if>
+              </div></sc-if>
               <label class="ui-label"><span>{{t.vsCmds}}</span><input id="vscmds" type="text" maxlength="200" value="{{vs.cmds}}" placeholder="{{vs.cmdsDef}}" onChange="{{vs.onCmds}}" class="ui-field"></label>
               <span class="ui-hint" style="margin-top: -8px">{{t.vsCmdsHint}}</span>
               <sc-if value="{{vs.cmdClashShow}}" hint-placeholder-val="{{ false }}"><span role="status" style="font-size: calc(13px * var(--rs)); font-weight: 600; color: var(--warn)">{{vs.cmdClash}}</span></sc-if>
