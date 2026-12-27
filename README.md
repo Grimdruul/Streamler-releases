@@ -105,6 +105,17 @@ The README inside says how to add it under your stream. Entirely voluntary.
 
 Click a panel to download the kit.
 
+## How it is made
+
+- **The program on the PC:** Node.js and TypeScript, without third-party npm packages in it.
+- **The panel:** a web page in plain JavaScript, no frameworks. It opens in the browser, nothing to install on the tablet.
+- **The tray menu, the updater and the player's window:** C#, the player on Microsoft WebView2.
+- **Tests:** more than 600 automatic ones for the logic and about 90 for the panel in a real browser, with Playwright. The code is
+  also checked by TypeScript and ESLint, and a new version is tried by hand.
+- **Licences:** before the code was opened, the source files were scanned with ScanCode for code of others.
+- **How we work:** decisions first, then small changes, each in its own pull request. The code is written with Claude (Anthropic), the
+  decisions and the testing are a human's.
+
 ## Licence and source code
 
 Streamler is free software under the [GNU GPL 3 or later](https://www.gnu.org/licenses/gpl-3.0.html), without any warranty. You may study, change
@@ -222,6 +233,17 @@ Streamler безкоштовний, зокрема для монетизован
 <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-purple.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a> <a href="https://github.com/Grimdruul/Streamler-releases/raw/main/assets/twitch/Streamler-Twitch-kit.zip"><img src="assets/twitch/streamler-panel-uk-dark.png" width="320" alt="Завантажити плашки Streamler для Twitch"></a>
 
 Натисніть на плашку, щоб завантажити набір.
+
+### Як зроблено
+
+- **Програма на ПК:** Node.js і TypeScript, без сторонніх npm-пакетів усередині.
+- **Пульт:** вебсторінка на звичайному JavaScript, без фреймворків. Відкривається в браузері, на планшет нічого не встановлюється.
+- **Меню біля годинника, оновлення й вікно плеєра:** C#, плеєр працює на Microsoft WebView2.
+- **Тести:** понад 600 автоматичних для логіки й близько 90 для пульта в справжньому браузері, через Playwright. Код також перевіряють
+  TypeScript і ESLint, а нову версію пробуємо вручну.
+- **Ліцензії:** перед відкриттям коду вихідні файли перевірили сканером ScanCode, чи немає в них чужого коду.
+- **Як працюємо:** спершу рішення, потім малі зміни, кожна окремим pull request. Код написано з Claude (Anthropic), рішення й перевірка —
+  за людиною.
 
 ### Ліцензія та вихідний код
 
