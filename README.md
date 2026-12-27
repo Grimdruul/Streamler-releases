@@ -55,8 +55,7 @@ What we believe in:
   it needs to work.
   [What is kept and how to delete it](https://grimdruul.github.io/Streamler-releases/privacy.html?lang=en).
 - **Made to Twitch's rules.** The official sign-in and the official API, without your password. Viewers' data stays on your PC.
-  Streamler is an independent program: Twitch has not reviewed or endorsed it, and the streamer is responsible for what is
-  on their stream (music, prizes, content).
+  Streamler is an independent program; the streamer is responsible for what is on their stream (music, prizes, content).
 - **The game and the people, not the windows.** The panel is at hand, on a tablet or a second
   monitor, and does not take you away from your viewers.
 
@@ -174,8 +173,7 @@ https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
   сервісами, які потрібні для його роботи.
   [Що зберігається і як це видалити](https://grimdruul.github.io/Streamler-releases/privacy.html?lang=uk).
 - **За правилами Twitch.** Офіційний вхід і офіційний API, без вашого пароля. Дані глядачів лишаються на вашому ПК.
-  Streamler — незалежна програма: Twitch її не перевіряв і не схвалював, а за те, що звучить і відбувається на етері
-  (музика, призи, вміст), відповідає стример.
+  Streamler — незалежна програма; за те, що звучить і відбувається на етері (музика, призи, вміст), відповідає стример.
 - **Гра й люди, а не вікна.** Пульт під рукою, на планшеті чи другому моніторі, і не забирає вас
   від глядачів.
 
