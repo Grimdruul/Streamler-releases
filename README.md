@@ -21,7 +21,7 @@ This repository holds **only the releases** (the program itself is developed els
 
 ## The whole panel in a minute
 
-https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
+https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 
 <sub>GitHub starts it muted: turn the sound on in the player.</sub>
 
@@ -139,7 +139,7 @@ this page and the site). The idea, decisions and testing are Grimdruul's, the co
 
 ### Увесь пульт за хвилину
 
-https://github.com/user-attachments/assets/b28375a2-daa9-4eba-be2f-a8202cf19015
+https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 
 <sub>GitHub вмикає відео без звуку: увімкніть його в плеєрі.</sub>
 

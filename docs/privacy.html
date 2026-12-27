@@ -18,10 +18,10 @@
 <main class="text"><div class="wrap">
 <div lang="uk">
 <h1>Про дані</h1>
-<p class="ver">Версія тексту: 3 (2026-12-24)</p>
+<p class="ver">Версія тексту: 4 (2026-12-27)</p>
 <p>Коротко: усе лишається на вашому ПК. Автор Streamler не отримує жодних ваших даних.</p>
 <h2>1. Де зберігається</h2>
-<p>Усе, що Streamler зберігає, лежить у папці data поруч із програмою на вашому ПК: налаштування, ключі доступу до сервісів, які ви підключили (Twitch, OBS, Monobank, Telegram, Discord), історія чату (від 1 до 30 днів, як ви задали), статистика глядачів і етерів, історія донатів, ваші файли (картинки, звуки, відео, шрифти), журнали роботи й резервні копії. Ключі доступу зберігаються окремо від налаштувань і не показуються в інтерфейсі.</p>
+<p>Усе, що Streamler зберігає, лежить у папці data поруч із програмою на вашому ПК: налаштування, ключі доступу до сервісів, які ви підключили (Twitch, OBS, Monobank, Telegram, Discord), історія чату, статистика глядачів і етерів, історія донатів, ваші файли (картинки, звуки, відео, шрифти), журнали роботи й резервні копії. Ключі доступу зберігаються окремо від налаштувань і не показуються в інтерфейсі.</p>
 <h2>2. З ким Streamler з'єднується</h2>
 <p>Тільки з сервісами, які ви самі підключили або ввімкнули:</p>
 <ul>
@@ -36,20 +36,27 @@
 <h2>3. Чого Streamler не робить</h2>
 <p>Не надсилає аналітику, статистику використання, звіти про помилки чи будь-які ваші дані авторові або третім особам. Не показує рекламу.</p>
 <h2>4. Глядачі</h2>
-<p>Streamler бачить те, що Twitch показує вам як стримеру: повідомлення чату, ніки, події каналу. Ці дані використовуються лише для роботи функцій (модерація, статистика, оверлеї) і зберігаються тільки на вашому ПК.</p>
+<p>Streamler бачить те, що Twitch показує вам як стримеру: повідомлення чату, ніки, події каналу. Ці дані використовуються лише для роботи функцій (модерація, статистика, оверлеї) і зберігаються тільки на вашому ПК:</p>
+<ul>
+<li>історія чату — від 1 до 30 днів, як ви задали (спочатку 14);</li>
+<li>текст видалених повідомлень — 24 години, далі лишається тільки запис, що повідомлення видалено;</li>
+<li>статистика глядача — доки він приходить: через 12 місяців без появи в чаті вона видаляється;</li>
+<li>резервні копії — останні 7.</li>
+</ul>
+<p>Глядач може попросити вас видалити його дані або не зберігати їх. Для цього в «Налаштування → Статистика» торкніться його ніка: там є «Видалити дані» і «Не зберігати». У другому випадку лишається тільки його Twitch ID, щоб Streamler знав, кого пропускати. Дії модерації щодо такого глядача далі потрапляють у журнал. Після відновлення резервної копії видалені дані видаляються знову.</p>
 <h2>5. Планшет</h2>
 <p>Панель на планшеті працює лише з вашим ПК у домашній мережі. Виняток — картинки чату (смайли, гіфки, фото профілю): Twitch дає на них посилання, і планшет завантажує їх напряму з цих адрес. Передається лише звичайний запит на картинку.</p>
 <h2>6. Як видалити</h2>
-<p>Вийти з Twitch і відключити інші сервіси можна в «Налаштування → Підключення». Щоб видалити все, закрийте Streamler і видаліть папку data (або всю папку програми). Доступ Streamler до Twitch можна також скасувати на twitch.tv: Налаштування → Підключення.</p>
+<p>Вийти з Twitch і відключити інші сервіси можна в «Налаштування → Підключення». Під час виходу з Twitch можна видалити й усе, що він дав: історію чату, статистику, журнал модерації. Щоб видалити все, закрийте Streamler і видаліть папку data (або всю папку програми). Доступ Streamler до Twitch можна також скасувати на twitch.tv: Налаштування → Підключення.</p>
 <h2>7. Питання</h2>
 <p><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a>.</p>
 </div>
 <div lang="en">
 <h1>About your data</h1>
-<p class="ver">Text version: 3 (2026-12-24)</p>
+<p class="ver">Text version: 4 (2026-12-27)</p>
 <p>In short: everything stays on your PC. The author of Streamler receives none of your data.</p>
 <h2>1. Where it is kept</h2>
-<p>Everything Streamler keeps is in the folder data next to the program on your PC: the settings, the access keys of the services you connected (Twitch, OBS, Monobank, Telegram, Discord), the chat history (1 to 30 days, as you set it), the viewer and stream statistics, the donation history, your files (pictures, sounds, videos, fonts), the logs and the backups. The access keys are kept apart from the settings and never shown in the interface.</p>
+<p>Everything Streamler keeps is in the folder data next to the program on your PC: the settings, the access keys of the services you connected (Twitch, OBS, Monobank, Telegram, Discord), the chat history, the viewer and stream statistics, the donation history, your files (pictures, sounds, videos, fonts), the logs and the backups. The access keys are kept apart from the settings and never shown in the interface.</p>
 <h2>2. Whom Streamler talks to</h2>
 <p>Only the services you connected or switched on yourself:</p>
 <ul>
@@ -64,11 +71,18 @@
 <h2>3. What Streamler does not do</h2>
 <p>It sends no analytics, usage statistics, error reports or any of your data to the author or to third parties. It shows no ads.</p>
 <h2>4. Viewers</h2>
-<p>Streamler sees what Twitch shows you as the streamer: chat messages, names, channel events. This data is used only for the features (moderation, statistics, overlays) and kept only on your PC.</p>
+<p>Streamler sees what Twitch shows you as the streamer: chat messages, names, channel events. This data is used only for the features (moderation, statistics, overlays) and kept only on your PC:</p>
+<ul>
+<li>the chat history — 1 to 30 days, as you set it (14 at first);</li>
+<li>the words of deleted messages — 24 hours, then only the record that a message was deleted stays;</li>
+<li>a viewer's statistics — while they come: after 12 months without them in the chat they are deleted;</li>
+<li>the backups — the last 7.</li>
+</ul>
+<p>A viewer may ask you to delete their data or not to keep it. Tap their name in Settings → Statistics: there are "Delete data" and "Do not keep". With the second only their Twitch ID stays, so that Streamler knows whom to skip. Moderation actions against such a viewer still go to the log. After a backup is restored, deleted data is deleted again.</p>
 <h2>5. The tablet</h2>
 <p>The dashboard on the tablet works only with your PC on your home network. The exception is the chat's pictures (emotes, GIFs, profile photos): Twitch gives links to them, and the tablet downloads them straight from those addresses. Only an ordinary picture request is sent.</p>
 <h2>6. How to delete it</h2>
-<p>Log out of Twitch and disconnect the other services in Settings → Connections. To delete everything, close Streamler and delete the folder data (or the whole program folder). You can also revoke Streamler's access to Twitch on twitch.tv: Settings → Connections.</p>
+<p>Log out of Twitch and disconnect the other services in Settings → Connections. When you log out of Twitch, you can also delete all it gave: the chat history, the statistics, the moderation log. To delete everything, close Streamler and delete the folder data (or the whole program folder). You can also revoke Streamler's access to Twitch on twitch.tv: Settings → Connections.</p>
 <h2>7. Questions</h2>
 <p><a href="mailto:streamlersupport@gmail.com">streamlersupport@gmail.com</a>.</p>
 </div>
