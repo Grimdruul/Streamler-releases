@@ -159,6 +159,11 @@ footer p { flex-basis: 100%; margin: 0; font-size: 13px; }
   .top .wrap { gap: 10px; }
   .top .btn { padding: 0 12px; }
 }
+/* A page with text only (privacy.html). */
+.text { padding: 48px 0 72px; } .text .wrap { max-width: 800px; }
+.text h1 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -.02em; } .text h2 { font-size: 22px; margin-top: 34px; }
+.text p { margin-top: 12px; } .text .ver { color: var(--dim); font-size: 15px; } .text ul { padding-left: 22px; margin-top: 10px; } .text li { margin-top: 6px; }
+
 /* The picture for the videos and GIFs (dev/site-media.ts): only the demo, the tablet in front of the stream. */
 .film-only .top, .film-only .hero, .film-only main > section:not(.demo), .film-only footer, .film-only .demo-head, .film-only .label, .film-only .tell, .film-only .tries, .film-only .desk { display: none; }
 .film-only .demo { padding: 0; height: 860px; background: linear-gradient(120deg, #3c27ab, #5a3fe0); }

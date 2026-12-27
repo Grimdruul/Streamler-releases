@@ -35,7 +35,7 @@
   new ResizeObserver(fit).observe($('fit')); new ResizeObserver(fit).observe(stage);
 
   // ---- the overlays ----
-  var LOOK = { bg: '#000000', bgA: 0, rowBg: '#000000', rowA: 50, color: '#ffffff', size: 27, bold: true, font: 'Inter', shadow: 'shadow', icons: true };
+  var LOOK = { bg: '#000000', bgA: 0, rowBg: '#000000', rowA: 50, color: '#ffffff', size: 27, bold: true, font: 'Inter', shadow: 'shadow', icons: false };
   var hue = function (id, i) { var h = 0; for (var k = 0; k < id.length; k++) h = (h * 31 + id.charCodeAt(k)) % 360; return Math.round((h + i * 137.508) % 360); }; // as whHue of the dashboard
   var alertNow = null, alertT = null, seq = 0;
   function overlay(n) {

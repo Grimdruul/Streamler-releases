@@ -105,7 +105,7 @@
     if (fade !== demoFade) { demoFade = fade; demoQuiet = 0; }
     if (Date.now() < demoQuiet) return;
     var d = DEMO[demoN % DEMO.length], now = new Date(), h = now.getHours(), mm = (now.getMinutes() < 10 ? '0' : '') + now.getMinutes();
-    demoMsgs.push({ id: 'demo' + demoN, user: 'demo:' + d.name, platform: d.platform, name: d.name, color: d.color, parts: d.parts, time: (h < 10 ? '0' : '') + h + ':' + mm });
+    demoMsgs.push({ id: 'demo' + demoN, user: 'demo:' + d.name, platform: state.style.allPf ? d.platform : 'twitch', name: d.name, color: d.color, parts: d.parts, time: (h < 10 ? '0' : '') + h + ':' + mm });
     demoN++;
     if (fade > 0 && fade <= 30 && demoN % DEMO.length === 0) demoQuiet = Date.now() + (fade * 3 + 1) * 1000;
     demoMsgs = demoMsgs.slice(-state.style.max);
