@@ -113,8 +113,8 @@ Click a panel to download the kit.
 - **Tests:** more than 600 automatic ones for the logic and about 90 for the panel in a real browser, with Playwright. The code is
   also checked by TypeScript and ESLint, and a new version is tried by hand.
 - **Licences:** before the code was opened, the source files were scanned with ScanCode for code of others.
-- **How we work:** decisions first, then small changes, each in its own pull request. The code is written with Claude (Anthropic), the
-  decisions and the testing are a human's.
+- **How we work:** decisions first, then small changes in Git, each in its own branch and pull request on GitHub. The code is written with
+  Claude (Anthropic), the decisions and the testing are a human's.
 
 ## Licence and source code
 
@@ -242,8 +242,8 @@ Streamler безкоштовний, зокрема для монетизован
 - **Тести:** понад 600 автоматичних для логіки й близько 90 для пульта в справжньому браузері, через Playwright. Код також перевіряють
   TypeScript і ESLint, а нову версію пробуємо вручну.
 - **Ліцензії:** перед відкриттям коду вихідні файли перевірили сканером ScanCode, чи немає в них чужого коду.
-- **Як працюємо:** спершу рішення, потім малі зміни, кожна окремим pull request. Код написано з Claude (Anthropic), рішення й перевірка —
-  за людиною.
+- **Як працюємо:** спершу рішення, потім малі зміни в Git, кожна окремою гілкою та pull request на GitHub. Код написано з Claude (Anthropic),
+  рішення й перевірка — за людиною.
 
 ### Ліцензія та вихідний код
 
