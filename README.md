@@ -136,6 +136,7 @@ this page and the site). The idea, decisions and testing are Grimdruul's, the co
 - Discord: https://discord.gg/UXQdsu6BWs
 - Mail: streamlersupport@gmail.com
 - Brand book (colours, fonts, logo, sizes): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
+- Presentation (10 slides): [Streamler-presentation-en.pdf](https://grimdruul.github.io/Streamler-releases/Streamler-presentation-en.pdf)
 
 ---
 
@@ -271,3 +272,4 @@ Streamler — вільна програма за ліцензією [GNU GPL 3 �
 - Discord: https://discord.gg/UXQdsu6BWs
 - Пошта: streamlersupport@gmail.com
 - Брендбук (кольори, шрифти, логотип, розміри): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
+- Презентація (10 слайдів): [Streamler-presentation-uk.pdf](https://grimdruul.github.io/Streamler-releases/Streamler-presentation-uk.pdf)
