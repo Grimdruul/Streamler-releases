@@ -126,6 +126,7 @@ Click a panel to download the kit.
 - **AI and the human:** yes, the code is written with an AI, Claude (Anthropic). The idea, the decisions and the testing are the author's. He has
   a technical background and experience from before the days of AI: developing as a programmer, testing projects as a QA and leading them.
   More than 175 hours of his work have gone into Streamler so far, including tests on live streams.
+  Can you vibe-code the same thing yourself? Yes, you can. Just be ready to spend at least as much time to reach the same quality and stability.
 
 ## Licence and source code
 
@@ -266,7 +267,8 @@ Streamler безкоштовний, зокрема для монетизован
 - **Як працюємо:** спершу рішення, потім малі зміни в Git, кожна окремою гілкою та pull request на GitHub.
 - **ШІ та людина:** так, код написано з ШІ, Claude (Anthropic). Задум, рішення й перевірка — за автором. Він має технічний бекграунд і досвід
   ще з часів до появи ШІ: розробляв як програміст, перевіряв проєкти як QA та керував ними. На Streamler пішло вже понад 175 годин
-  його роботи, зокрема на тести на живих етерах.
+  його роботи, зокрема на тести на живих етерах. Чи можна навайбкодити таке саме? Так, можна. Просто будьте готові витратити щонайменше
+  стільки ж часу, щоб отримати таку саму якість і стабільність.
 
 ### Ліцензія та вихідний код
 
