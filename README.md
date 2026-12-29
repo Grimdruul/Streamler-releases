@@ -11,8 +11,8 @@
 <a href="https://grimdruul.github.io/Streamler-releases/?lang=en#demo"><img src="assets/demo/try-en.png" height="44" alt="Try in your browser"></a>&nbsp;&nbsp;<a href="https://github.com/Grimdruul/Streamler-releases/releases/latest"><img src="assets/demo/get-en.png" height="44" alt="Download for Windows"></a>
 
 **Streamler** is a dashboard for streaming on Twitch with everything in one place: the chat with moderation, OBS controls,
-overlays, rewards, Monobank donations, music requests, a giveaway, a spinner, counters and more, on a tablet or a second
-monitor. The program runs on your Windows PC; the dashboard opens in the browser, on that PC or on a tablet in your home network.
+overlays, rewards, Monobank donations, a voice that reads donations and the chat, music requests, a giveaway, a spinner, counters and more, on a
+tablet, a phone or a second monitor. The program runs on your Windows PC; the dashboard opens in the browser, on that PC or on another device in your home network.
 
 This repository holds **only the releases** (the program itself is developed elsewhere).
 
@@ -36,6 +36,10 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 <td width="50%" valign="top"><b>Monobank donations</b><br><img src="assets/demo/donation.gif" alt="Monobank donations" width="100%"></td>
 <td width="50%" valign="top"><b>Music from the chat</b><br><img src="assets/demo/music.gif" alt="Music from the chat" width="100%"></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>Text to speech</b><br><img src="docs/media/voice-en.webp" alt="A chat message is being read by the voice, «Stop» and «Next» under it" width="100%"></td>
+<td width="50%" valign="top"><b>How the voice works</b><br><br>It reads donations and chat messages: with a sign or for a reward. In Ukrainian and English.<br><br>Offline voices work on your PC, free. Google's voices need your own key: Streamler counts the characters and stays within the free amount.</td>
+</tr>
 </table>
 
 ## Why Streamler
@@ -47,7 +51,7 @@ a bot in one service, alerts in another, music in a third. Streamler brings it t
 
 What we believe in:
 
-- **Everything in one place.** Chat, OBS, donations, music, rewards and overlays, all in one panel.
+- **Everything in one place.** Chat, OBS, donations, text to speech, music, rewards and overlays, all in one panel.
 - **An easy start.** Install it, sign in to Twitch, connect OBS, and you can go live.
 - **Free and open.** No paid features, for monetised streams too, and the code is open to everyone.
 - **No extra middlemen.** Streamler runs on your PC. It needs no server of ours and no extra account.
@@ -56,7 +60,7 @@ What we believe in:
   [What is kept and how to delete it](https://grimdruul.github.io/Streamler-releases/privacy.html?lang=en).
 - **Made to Twitch's rules.** The official sign-in and the official API, without your password. Viewers' data stays on your PC.
   Streamler is an independent open-source program; the streamer is responsible for what is on their stream (music, prizes, content).
-- **The game and the people, not the windows.** The panel is at hand, on a tablet or a second
+- **The game and the people, not the windows.** The panel is at hand, on a tablet, a phone or a second
   monitor, and does not take you away from your viewers.
 
 ## Install
@@ -86,6 +90,7 @@ first (`data\backups\`).
 | `app-<version>.zip` | everything but Node.js: what the tray downloads for an update |
 | `node-<version>.zip` | Node.js alone: downloaded only when its version changes |
 | `Streamler-sources-<version>.zip` | the source code of this version (GNU GPL 3): not needed to use the program |
+| `Streamler-voice-engine.bin` | the engine of the offline voices (in the release 1.2.0): Streamler downloads it by itself |
 | `latest.json`, `latest.json.sig` | what the tray reads: the version, the parts with their SHA-256, what is new; signed (the tray refuses anything unsigned) |
 
 ## Support Streamler
@@ -107,10 +112,11 @@ Click a panel to download the kit.
 
 ## How it is made
 
-- **The program on the PC:** Node.js and TypeScript, without third-party npm packages in it.
+- **The program on the PC:** Node.js and TypeScript. The only third-party npm package is ONNX Runtime for the offline voices, with espeak-ng
+  preparing the pronunciation; both are downloaded only when you turn the voices on.
 - **The panel:** a web page in plain JavaScript, no frameworks. It opens in the browser, nothing to install on the tablet.
 - **The tray menu, the updater and the player's window:** C#, the player on Microsoft WebView2.
-- **Tests:** more than 600 automatic ones for the logic and about 90 for the panel in a real browser, with Playwright. The code is
+- **Tests:** more than 700 automatic ones for the logic and more than 90 for the panel in a real browser, with Playwright. The code is
   also checked by TypeScript and ESLint, and a new version is tried by hand.
 - **Licences:** before the code was opened, the source files were scanned with ScanCode for code of others.
 - **How we work:** decisions first, then small changes in Git, each in its own branch and pull request on GitHub. The code is written with
@@ -138,8 +144,8 @@ this page and the site). The idea, decisions and testing are Grimdruul's, the co
 [<img src="assets/flags/gb.svg" height="14" alt=""> English ↑](#streamler)
 
 **Streamler** — панель для етерів на Twitch, де все в одному місці: чат із модерацією, керування OBS, оверлеї, нагороди,
-донати Monobank, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті чи другому моніторі.
-Програма працює на вашому ПК з Windows, а панель відкривається в браузері: на цьому ж ПК або на планшеті в домашній мережі.
+донати Monobank, озвучка донатів і чату, замовлення музики, розіграш, спінер, лічильники та інше — на планшеті, телефоні чи другому моніторі.
+Програма працює на вашому ПК з Windows, а панель відкривається в браузері: на цьому ж ПК або на іншому пристрої в домашній мережі.
 
 Тут лише **релізи** (сама програма розробляється окремо).
 
@@ -165,6 +171,10 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 <td width="50%" valign="top"><b>Донати Monobank</b><br><img src="assets/demo/donation.gif" alt="Донати Monobank" width="100%"></td>
 <td width="50%" valign="top"><b>Музика з чату</b><br><img src="assets/demo/music.gif" alt="Музика з чату" width="100%"></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><b>Озвучка</b><br><img src="docs/media/voice-uk.webp" alt="Голос читає повідомлення чату, під ним «Стоп» і «Далі»" width="100%"></td>
+<td width="50%" valign="top"><b>Як працює голос</b><br><br>Читає донати й повідомлення чату: зі знаком або за нагороду. Українською й англійською.<br><br>Офлайн-голоси працюють на вашому ПК, безкоштовно. Для голосів Google потрібен ваш ключ: Streamler рахує символи й не виходить за безкоштовний обсяг.</td>
+</tr>
 </table>
 
 ### Навіщо Streamler
@@ -176,7 +186,7 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 
 У що ми віримо:
 
-- **Усе в одному місці.** Чат, OBS, донати, музика, нагороди й оверлеї — в одному пульті.
+- **Усе в одному місці.** Чат, OBS, донати, озвучка, музика, нагороди й оверлеї — в одному пульті.
 - **Легкий старт.** Встановили, увійшли у Twitch, підключили OBS — і можна в етер.
 - **Безкоштовно й відкрито.** Без платних функцій, зокрема для етерів із заробітком, а код може переглянути кожен.
 - **Без зайвих посередників.** Streamler працює на вашому ПК. Йому не потрібні наш сервер чи ще один акаунт.
@@ -185,7 +195,7 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
   [Що зберігається і як це видалити](https://grimdruul.github.io/Streamler-releases/privacy.html?lang=uk).
 - **За правилами Twitch.** Офіційний вхід і офіційний API, без вашого пароля. Дані глядачів лишаються на вашому ПК.
   Streamler — незалежна програма з відкритим вихідним кодом; за те, що звучить і відбувається на етері (музика, призи, вміст), відповідає стример.
-- **Гра й люди, а не вікна.** Пульт під рукою, на планшеті чи другому моніторі, і не забирає вас
+- **Гра й люди, а не вікна.** Пульт під рукою, на планшеті, телефоні чи другому моніторі, і не забирає вас
   від глядачів.
 
 ### Встановлення
@@ -215,6 +225,7 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
 | `app-<версія>.zip` | усе, крім Node.js: це трей завантажує для оновлення |
 | `node-<версія>.zip` | лише Node.js: завантажується, тільки коли змінилася його версія |
 | `Streamler-sources-<версія>.zip` | вихідний код цієї версії (GNU GPL 3): для користування програмою не потрібен |
+| `Streamler-voice-engine.bin` | двигун офлайн-голосів (у релізі 1.2.0): Streamler завантажує його сам |
 | `latest.json`, `latest.json.sig` | те, що читає трей: версія, частини з SHA-256, що нового; з підписом (непідписане трей не приймає) |
 
 ### Підтримати Streamler
@@ -236,10 +247,11 @@ Streamler безкоштовний, зокрема для монетизован
 
 ### Як зроблено
 
-- **Програма на ПК:** Node.js і TypeScript, без сторонніх npm-пакетів усередині.
+- **Програма на ПК:** Node.js і TypeScript. Зі сторонніх npm-пакетів — лише ONNX Runtime для офлайн-голосів, вимову готує espeak-ng;
+  обидва завантажуються, тільки коли ви вмикаєте голоси.
 - **Пульт:** вебсторінка на звичайному JavaScript, без фреймворків. Відкривається в браузері, на планшет нічого не встановлюється.
 - **Меню біля годинника, оновлення й вікно плеєра:** C#, плеєр працює на Microsoft WebView2.
-- **Тести:** понад 600 автоматичних для логіки й близько 90 для пульта в справжньому браузері, через Playwright. Код також перевіряють
+- **Тести:** понад 700 автоматичних для логіки й понад 90 для пульта в справжньому браузері, через Playwright. Код також перевіряють
   TypeScript і ESLint, а нову версію пробуємо вручну.
 - **Ліцензії:** перед відкриттям коду вихідні файли перевірили сканером ScanCode, чи немає в них чужого коду.
 - **Як працюємо:** спершу рішення, потім малі зміни в Git, кожна окремою гілкою та pull request на GitHub. Код написано з Claude (Anthropic),
