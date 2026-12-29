@@ -75,6 +75,12 @@
       USERS['mono:' + d.name] = { name: d.name, dark: '#ffd34d', light: '#8a6100', badges: [] };
       comp.addMessage({ kind: 'mono', u: 'mono:' + d.name, amount: { value: d.sum, unit: '₴' }, parts: [{ t: 'text', v: d.text }], time: clock() });
     },
+    // «Озвучка» reads a message (the picture of the site, dev/site-media.ts).
+    voice: function (d) {
+      var u = Object.keys(USERS).filter(function (k) { return USERS[k].name === 'PixelFern'; })[0];
+      comp.addMessage({ u: u, parts: [{ t: 'text', v: d.text }], time: clock() });
+      comp.setState({ ttsNow: { name: 'PixelFern', kind: 'chat', waiting: 2 } });
+    },
     lang: function (d) { lang = d.lang === 'en' ? 'en' : 'uk'; names(comp); comp.setState({ lang: lang }); }
   };
   addEventListener('message', function (e) {
