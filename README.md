@@ -132,7 +132,7 @@ this page and the site). The idea, decisions and testing are Grimdruul's, the co
 ## Contact
 
 - Site: https://grimdruul.github.io/Streamler-releases/?lang=en
-- Twitch: https://www.twitch.tv/streamler_app
+- Twitch: https://www.twitch.tv/streamler_app/about
 - Discord: https://discord.gg/UXQdsu6BWs
 - Mail: streamlersupport@gmail.com
 - Brand book (colours, fonts, logo, sizes): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
@@ -267,7 +267,7 @@ Streamler — вільна програма за ліцензією [GNU GPL 3 �
 ### Зв’язок
 
 - Сайт: https://grimdruul.github.io/Streamler-releases/
-- Twitch: https://www.twitch.tv/streamler_app
+- Twitch: https://www.twitch.tv/streamler_app/about
 - Discord: https://discord.gg/UXQdsu6BWs
 - Пошта: streamlersupport@gmail.com
 - Брендбук (кольори, шрифти, логотип, розміри): [Streamler-brandbook.pdf](assets/brand/Streamler-brandbook.pdf)
