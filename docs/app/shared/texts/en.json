@@ -277,6 +277,19 @@
     "game": "Game",
     "test": "🧪 Test announcement"
   },
+  "tts": {
+    "help": "text — a computer voice reads it aloud",
+    "says": "{user} says: {text}",
+    "limitPc": "The online voice has used up its limit for this month; an offline voice reads from now on.",
+    "limitStop": "The online voice has used up its limit for this month; messages are not read aloud any more.",
+    "donation": "{user} donated {amount} {currency}. {message}",
+    "nobody": "Somebody",
+    "title": "Read my message aloud",
+    "prompt": "Write a text: the voice reads it on the stream.",
+    "notAllowed": "@{user}, such a text is not read aloud. Your points are back.",
+    "cannot": "@{user}, the voice cannot read this. Your points are back.",
+    "long": "@{user}, the text is too long (up to {n} characters). Your points are back."
+  },
   "timed": {
     "streamler": "Streamler — a Twitch stream panel on your tablet: chat with moderation, OBS control, overlays, rewards, Monobank donations, song requests, giveaways, a wheel, counters and more https://github.com/Grimdruul/Streamler-releases made in Ukraine 💛💙"
   }
