@@ -63,6 +63,9 @@ What we believe in:
 - **The game and the people, not the windows.** The panel is at hand, on a tablet, a phone or a second
   monitor, and does not take you away from your viewers.
 
+**Streamler grows with its streamers.** Some already use it all the time and tell us what is missing: that is how key folders
+and the panel without the chat came about. Missing something? Tell us on [Discord](https://discord.gg/UXQdsu6BWs).
+
 ## Install
 
 1. **Before unpacking:** right-click the downloaded zip → **Properties** → tick **Unblock** at the bottom → **OK**.
@@ -198,6 +201,9 @@ https://github.com/user-attachments/assets/588342d5-c8aa-4a1b-ae14-9c20e9655bd0
   Streamler — незалежна програма з відкритим вихідним кодом; за те, що звучить і відбувається на етері (музика, призи, вміст), відповідає стример.
 - **Гра й люди, а не вікна.** Пульт під рукою, на планшеті, телефоні чи другому моніторі, і не забирає вас
   від глядачів.
+
+**Streamler росте разом зі стримерами.** Дехто вже користується ним постійно й підказує, чого бракує: так з’явилися папки
+для клавіш і пульт без чату. Бракує чогось вам? Напишіть у [Discord](https://discord.gg/UXQdsu6BWs).
 
 ### Встановлення
 

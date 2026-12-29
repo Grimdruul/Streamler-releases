@@ -116,6 +116,7 @@ section { padding: 72px 0; scroll-margin-top: 40px; }
 .steps p { color: var(--dim); font-size: 16px; margin-top: 6px; }
 .end { text-align: center; }
 .end .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
+.nw { white-space: nowrap; }
 .end .lead { margin-left: auto; margin-right: auto; }
 footer { border-top: 1px solid var(--line); padding: 26px 0; color: var(--dim); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; }
