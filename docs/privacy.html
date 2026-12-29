@@ -18,10 +18,10 @@
 <main class="text"><div class="wrap">
 <div lang="uk">
 <h1>Про дані</h1>
-<p class="ver">Версія тексту: 4 (2026-12-27)</p>
-<p>Коротко: усе лишається на вашому ПК. Автор Streamler не отримує жодних ваших даних.</p>
+<p class="ver">Версія тексту: 5 (2026-12-29)</p>
+<p>Коротко: усе лишається на вашому ПК, крім того, що потрібно сервісам, які ви самі підключили. Автор Streamler не отримує жодних ваших даних.</p>
 <h2>1. Де зберігається</h2>
-<p>Усе, що Streamler зберігає, лежить у папці data поруч із програмою на вашому ПК: налаштування, ключі доступу до сервісів, які ви підключили (Twitch, OBS, Monobank, Telegram, Discord), історія чату, статистика глядачів і етерів, історія донатів, ваші файли (картинки, звуки, відео, шрифти), журнали роботи й резервні копії. Ключі доступу зберігаються окремо від налаштувань і не показуються в інтерфейсі.</p>
+<p>Усе, що Streamler зберігає, лежить у папці data поруч із програмою на вашому ПК: налаштування, ключі доступу до сервісів, які ви підключили (Twitch, OBS, Monobank, Telegram, Discord, Google), історія чату, статистика глядачів і етерів, історія донатів, ваші файли (картинки, звуки, відео, шрифти), журнали роботи й резервні копії. Ключі доступу зберігаються окремо від налаштувань і не показуються в інтерфейсі.</p>
 <h2>2. З ким Streamler з'єднується</h2>
 <p>Тільки з сервісами, які ви самі підключили або ввімкнули:</p>
 <ul>
@@ -30,11 +30,13 @@
 <li>Monobank — ваша банка (api.monobank.ua);</li>
 <li>YouTube і SoundCloud — програвання замовленої музики. Вікно плеєра — браузерний двигун (Microsoft WebView2, Edge або Google Chrome, як ви виберете), на нього діють і правила його виробника;</li>
 <li>Telegram і Discord — анонси етерів, якщо ви їх увімкнули;</li>
-<li>GitHub — перевірка оновлень у треї (сторінка <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); передається лише звичайний запит на завантаження файлу.</li>
+<li>GitHub — перевірка оновлень у треї (сторінка <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); передається лише звичайний запит на завантаження файлу;</li>
+<li>Hugging Face і GitHub — список голосів, голоси й рушій озвучки, коли ви натискаєте «Завантажити» чи «Оновити» (huggingface.co, github.com). Тексти повідомлень туди не надсилаються: офлайн-голос працює на вашому ПК;</li>
+<li>Google — якщо для озвучки ви вибрали голос Google і ввели свій ключ. Тоді тексти, які читає голос (повідомлення глядачів, донати, імена їхніх авторів), надсилаються до Google (texttospeech.googleapis.com). Без цього вибору вони лишаються на ПК.</li>
 </ul>
 <p>Що ці сервіси роблять з даними, описують їхні власні правила конфіденційності.</p>
 <h2>3. Чого Streamler не робить</h2>
-<p>Не надсилає аналітику, статистику використання, звіти про помилки чи будь-які ваші дані авторові або третім особам. Не показує рекламу.</p>
+<p>Не надсилає аналітику, статистику використання, звіти про помилки чи будь-які ваші дані авторові. Третім особам передає лише те, що ви самі ввімкнули (пункт 2). Не показує рекламу.</p>
 <h2>4. Глядачі</h2>
 <p>Streamler бачить те, що Twitch показує вам як стримеру: повідомлення чату, ніки, події каналу. Ці дані використовуються лише для роботи функцій (модерація, статистика, оверлеї) і зберігаються тільки на вашому ПК:</p>
 <ul>
@@ -53,10 +55,10 @@
 </div>
 <div lang="en">
 <h1>About your data</h1>
-<p class="ver">Text version: 4 (2026-12-27)</p>
-<p>In short: everything stays on your PC. The author of Streamler receives none of your data.</p>
+<p class="ver">Text version: 5 (2026-12-29)</p>
+<p>In short: everything stays on your PC, except what the services you connected yourself need. The author of Streamler receives none of your data.</p>
 <h2>1. Where it is kept</h2>
-<p>Everything Streamler keeps is in the folder data next to the program on your PC: the settings, the access keys of the services you connected (Twitch, OBS, Monobank, Telegram, Discord), the chat history, the viewer and stream statistics, the donation history, your files (pictures, sounds, videos, fonts), the logs and the backups. The access keys are kept apart from the settings and never shown in the interface.</p>
+<p>Everything Streamler keeps is in the folder data next to the program on your PC: the settings, the access keys of the services you connected (Twitch, OBS, Monobank, Telegram, Discord, Google), the chat history, the viewer and stream statistics, the donation history, your files (pictures, sounds, videos, fonts), the logs and the backups. The access keys are kept apart from the settings and never shown in the interface.</p>
 <h2>2. Whom Streamler talks to</h2>
 <p>Only the services you connected or switched on yourself:</p>
 <ul>
@@ -65,11 +67,13 @@
 <li>Monobank — your jar (api.monobank.ua);</li>
 <li>YouTube and SoundCloud — playing the requested music. The player's window is a browser engine (Microsoft WebView2, Edge or Google Chrome, as you choose): its maker's own rules apply to it too;</li>
 <li>Telegram and Discord — stream announcements, if you switched them on;</li>
-<li>GitHub — the tray's update check (the page <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); only an ordinary file download request is sent.</li>
+<li>GitHub — the tray's update check (the page <a href="https://github.com/Grimdruul/Streamler-releases">github.com/Grimdruul/Streamler-releases</a>); only an ordinary file download request is sent;</li>
+<li>Hugging Face and GitHub — the list of voices, the voices and the speech engine, when you press "Download" or "Update" (huggingface.co, github.com). The texts of messages are not sent there: an offline voice works on your PC;</li>
+<li>Google — if you chose a Google voice for text to speech and entered your own key. Then the texts the voice reads (viewers' messages, donations, the names of their authors) are sent to Google (texttospeech.googleapis.com). Without that choice they stay on your PC.</li>
 </ul>
 <p>What these services do with data is described in their own privacy policies.</p>
 <h2>3. What Streamler does not do</h2>
-<p>It sends no analytics, usage statistics, error reports or any of your data to the author or to third parties. It shows no ads.</p>
+<p>It sends no analytics, usage statistics, error reports or any of your data to the author. Third parties get only what you switched on yourself (item 2). It shows no ads.</p>
 <h2>4. Viewers</h2>
 <p>Streamler sees what Twitch shows you as the streamer: chat messages, names, channel events. This data is used only for the features (moderation, statistics, overlays) and kept only on your PC:</p>
 <ul>
